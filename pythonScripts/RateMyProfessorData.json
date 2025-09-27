@@ -1,2662 +1,2892 @@
 {
-    "Kurt Schulze": {
-        "avgRating": 2.3000000000000003,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2710242
-    },
-    "Pratap Pullammanappallil": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.6,
-        "professorID": 1591257
-    },
-    "Donal Bissainte": {
-        "avgRating": 5,
-        "avgDifficulty": 1.5,
-        "professorID": 2974817
-    },
-    "Wilfred Vermerris": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 1149298
-    },
-    "Austin Moss": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 3063643
-    },
-    "Elizabeth Cronin": {
-        "avgRating": 5,
-        "avgDifficulty": 2.1,
-        "professorID": 3044654
-    },
-    "Aaron Zubia": {
-        "avgRating": 3.1,
-        "avgDifficulty": 4.1000000000000005,
-        "professorID": 2999682
-    },
-    "Prabhat Mishra": {
-        "avgRating": 3.1,
-        "avgDifficulty": 3.5,
-        "professorID": 1543702
-    },
-    "Emily Overend": {
-        "avgRating": 2.5,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 2964024
-    },
-    "Md. Shamsudduha Sami": {
-        "avgRating": 4,
-        "avgDifficulty": 2,
-        "professorID": 3102572
-    },
-    "Peter Rudnytsky": {
-        "avgRating": 2.6,
-        "avgDifficulty": 4.1000000000000005,
-        "professorID": 293266
-    },
-    "Paul Basler": {
+    "Gustav Paulay": {
         "avgRating": 4.1000000000000005,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 143852
-    },
-    "James Cauraugh": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 3,
-        "professorID": 129811
-    },
-    "Kevin Folta": {
-        "avgRating": 4.7,
-        "avgDifficulty": 2.4000000000000004,
-        "professorID": 512605
-    },
-    "John Streese": {
-        "avgRating": 4.9,
-        "avgDifficulty": 2.6,
-        "professorID": 2367129
-    },
-    "Kimberly Williams": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2765275
-    },
-    "Erik Sander": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 3.6,
-        "professorID": 1816898
-    },
-    "Vasudha Narayanan": {
-        "avgRating": 2,
-        "avgDifficulty": 3.9000000000000004,
-        "professorID": 434347
-    },
-    "Ali Mian": {
-        "avgRating": 4,
-        "avgDifficulty": 2.6,
-        "professorID": 2742320
-    },
-    "Anwesha Chattopadhyay": {
-        "avgRating": 3.5,
-        "avgDifficulty": 2.2,
-        "professorID": 2705262
-    },
-    "Bruce Carroll": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 2.6,
-        "professorID": 945067
-    },
-    "Garrett Beatty": {
-        "avgRating": 4,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 2112437
-    },
-    "Stephen Coombes": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.7,
-        "professorID": 2350086
-    },
-    "Sarah Furtney": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2,
-        "professorID": 2988466
-    },
-    "Georgia Papadogeorgou": {
-        "avgRating": 3.6,
-        "avgDifficulty": 4.800000000000001,
-        "professorID": 2611855
-    },
-    "Jessica Francis": {
-        "avgRating": 5,
-        "avgDifficulty": 1.5,
-        "professorID": 2956600
-    },
-    "Paul Sell": {
-        "avgRating": 2.6,
-        "avgDifficulty": 3.5,
-        "professorID": 2529190
-    },
-    "Krishnaswami Alladi": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 3.1,
-        "professorID": 1383097
-    },
-    "Jill Goslinga": {
-        "avgRating": 3,
-        "avgDifficulty": 4.1000000000000005,
-        "professorID": 1363607
-    },
-    "Giulio Ronzoni": {
-        "avgRating": 4.7,
-        "avgDifficulty": 2.2,
-        "professorID": 2840928
-    },
-    "Emily Butler": {
-        "avgRating": 4.5,
-        "avgDifficulty": 3,
-        "professorID": 2163822
-    },
-    "Prajakatta Mulay": {
-        "avgRating": 5,
-        "avgDifficulty": 1,
-        "professorID": 3113085
-    },
-    "Haruna Kyomoto": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 3027295
-    },
-    "Melanie Ross": {
-        "avgRating": 4.2,
-        "avgDifficulty": 4.3,
-        "professorID": 1134630
-    },
-    "Lora Levett": {
-        "avgRating": 4.5,
-        "avgDifficulty": 2.6,
-        "professorID": 742709
-    },
-    "Missy Shabazz": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 2407372
-    },
-    "Olivier Walther": {
-        "avgRating": 3.9000000000000004,
-        "avgDifficulty": 2.7,
-        "professorID": 2640877
-    },
-    "Kim Bastable": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2847777
-    },
-    "Todd Osborne": {
-        "avgRating": 4.3,
-        "avgDifficulty": 3.7,
-        "professorID": 2338417
-    },
-    "Hengxuan Chi": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 2812544
-    },
-    "Terence Ryan": {
-        "avgRating": 4,
-        "avgDifficulty": 4,
-        "professorID": 2718551
-    },
-    "Stephen Mullens": {
-        "avgRating": 5,
-        "avgDifficulty": 2.5,
-        "professorID": 2526848
-    },
-    "Scott Mccullough": {
-        "avgRating": 4.2,
-        "avgDifficulty": 2,
-        "professorID": 185770
-    },
-    "Welson Tremura": {
-        "avgRating": 3.9000000000000004,
         "avgDifficulty": 3.3000000000000003,
-        "professorID": 322062
+        "professorID": 704900
     },
-    "Nick Heitzman": {
-        "avgRating": 5,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2513637
-    },
-    "Ivan Ruchkin": {
-        "avgRating": 4,
-        "avgDifficulty": 3.7,
-        "professorID": 3057377
-    },
-    "Christopher Mcleod": {
-        "avgRating": 4.7,
-        "avgDifficulty": 3.7,
-        "professorID": 3056650
-    },
-    "Michael Olexa": {
-        "avgRating": 4.5,
-        "avgDifficulty": 3.1,
-        "professorID": 449716
-    },
-    "Joshua Moon": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 3094238
-    },
-    "Meredith Farnum": {
-        "avgRating": 4.5,
-        "avgDifficulty": 1.4000000000000001,
-        "professorID": 599258
-    },
-    "Anthony Middlebrooks": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 2856515
-    },
-    "Whittaker Schroder": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2986058
-    },
-    "Joseph Miguez": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2786607
-    },
-    "Roger Austin": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 1148388
-    },
-    "Bojan Lazarevic": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2,
-        "professorID": 2527052
-    },
-    "Karim Asghari": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 3,
-        "professorID": 256650
-    },
-    "Steve Johnson": {
+    "Neill Wallis": {
         "avgRating": 4.4,
-        "avgDifficulty": 3,
-        "professorID": 1340526
-    },
-    "Amber Bollinger": {
-        "avgRating": 4,
-        "avgDifficulty": 1.5,
-        "professorID": 2806175
-    },
-    "Georgette Kluiters": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 2830851
-    },
-    "Michael Carrillo": {
-        "avgRating": 4,
-        "avgDifficulty": 2,
-        "professorID": 2765380
-    },
-    "Tracy Johns": {
-        "avgRating": 4.7,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 180887
-    },
-    "Valeria Marcia": {
-        "avgRating": 5,
-        "avgDifficulty": 2.5,
-        "professorID": 2961547
-    },
-    "Annemarie Furlong": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 2529961
-    },
-    "Gladys Cleland": {
-        "avgRating": 3.1,
-        "avgDifficulty": 2.7,
-        "professorID": 2298603
-    },
-    "Jean-Claude Bonzongo": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 3.7,
-        "professorID": 2274275
-    },
-    "Zhiyong Cheng": {
-        "avgRating": 3,
-        "avgDifficulty": 4,
-        "professorID": 2941036
-    },
-    "Nikolay Bliznyuk": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 1628484
-    },
-    "Rachel Carrico": {
-        "avgRating": 4.3,
         "avgDifficulty": 1.7000000000000002,
-        "professorID": 2554233
-    },
-    "Melissa White": {
-        "avgRating": 2.7,
-        "avgDifficulty": 2.6,
-        "professorID": 2464897
-    },
-    "Patrick Musgrave": {
-        "avgRating": 4.7,
-        "avgDifficulty": 2.5,
-        "professorID": 2731711
-    },
-    "Yuan Zhang": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 3014218
-    },
-    "Dustin Hall": {
-        "avgRating": 3.9000000000000004,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 2650445
-    },
-    "Samuel Martins": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 1.5,
-        "professorID": 2745504
-    },
-    "Peng Jiang": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 1.9000000000000001,
-        "professorID": 1052919
-    },
-    "Guido Mueller": {
-        "avgRating": 2.2,
-        "avgDifficulty": 4.2,
-        "professorID": 939260
-    },
-    "Michael Link": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 3028092
-    },
-    "David Winchester": {
-        "avgRating": 5,
-        "avgDifficulty": 1,
-        "professorID": 3061718
-    },
-    "Mang Tia": {
-        "avgRating": 4,
-        "avgDifficulty": 2.5,
-        "professorID": 1443291
-    },
-    "Melanie Correll": {
-        "avgRating": 3.1,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 1263265
-    },
-    "Satya Narayan": {
-        "avgRating": 1,
-        "avgDifficulty": 5,
-        "professorID": 2742836
-    },
-    "Timothy Halloran": {
-        "avgRating": 3.7,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 2709642
-    },
-    "Stephanie Fajre": {
-        "avgRating": 4,
-        "avgDifficulty": 3,
-        "professorID": 3033119
-    },
-    "Amy Williams": {
-        "avgRating": 5,
-        "avgDifficulty": 4,
-        "professorID": 2843786
-    },
-    "Joseph Delfino": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2.1,
-        "professorID": 731539
-    },
-    "Su Ar Lee": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 1.9000000000000001,
-        "professorID": 1030957
-    },
-    "Juannan Zhou": {
-        "avgRating": 1.1,
-        "avgDifficulty": 4.4,
-        "professorID": 2841666
-    },
-    "Michael Heckenberger": {
-        "avgRating": 3,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 701462
-    },
-    "Michael Clark": {
-        "avgRating": 3.5,
-        "avgDifficulty": 1.8,
-        "professorID": 2579015
-    },
-    "Gabriele Suboch": {
-        "avgRating": 1,
-        "avgDifficulty": 4.5,
-        "professorID": 2701404
-    },
-    "Scott Thompson": {
-        "avgRating": 4.5,
-        "avgDifficulty": 2.1,
-        "professorID": 2845358
-    },
-    "Hubert Wagner": {
-        "avgRating": 4.7,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 2860723
-    },
-    "Dennis Mitterer": {
-        "avgRating": 4,
-        "avgDifficulty": 1,
-        "professorID": 2463775
-    },
-    "Sujata Krishna": {
-        "avgRating": 3.7,
-        "avgDifficulty": 3.7,
-        "professorID": 2425565
-    },
-    "Randi Faris": {
-        "avgRating": 1.5,
-        "avgDifficulty": 4.3,
-        "professorID": 2640994
-    },
-    "James Sullivan": {
-        "avgRating": 4.7,
-        "avgDifficulty": 1.8,
-        "professorID": 1074530
-    },
-    "Peggy Borum": {
-        "avgRating": 1.8,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 720984
-    },
-    "Hal Knowles": {
-        "avgRating": 4.7,
-        "avgDifficulty": 2.2,
-        "professorID": 2438054
-    },
-    "Nicole Dorey": {
-        "avgRating": 2.4000000000000004,
-        "avgDifficulty": 3.5,
-        "professorID": 1089773
-    },
-    "Shawn Weatherford": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 4,
-        "professorID": 2395835
-    },
-    "Lindsay Carlton": {
-        "avgRating": 5,
-        "avgDifficulty": 2.5,
-        "professorID": 2917429
-    },
-    "Naomi Harrell": {
-        "avgRating": 5,
-        "avgDifficulty": 1,
-        "professorID": 2780937
-    },
-    "Sean Trainor": {
-        "avgRating": 4.9,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2117742
-    },
-    "Ocqua Murrell": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 1.7000000000000002,
-        "professorID": 2924721
-    },
-    "Zachary Hamaker": {
-        "avgRating": 2.9000000000000004,
-        "avgDifficulty": 3.9000000000000004,
-        "professorID": 2752370
-    },
-    "Ashleigh White": {
-        "avgRating": 3,
-        "avgDifficulty": 3,
-        "professorID": 2880137
-    },
-    "Mercedes Machado": {
-        "avgRating": 5,
-        "avgDifficulty": 1,
-        "professorID": 2359097
-    },
-    "Stephanie Wohlgemuth": {
-        "avgRating": 2.8000000000000003,
-        "avgDifficulty": 4.5,
-        "professorID": 1780488
-    },
-    "Katie Spargo": {
-        "avgRating": 5,
-        "avgDifficulty": 1,
-        "professorID": 3005965
-    },
-    "Catia Silva": {
-        "avgRating": 3.7,
-        "avgDifficulty": 4.2,
-        "professorID": 2565118
-    },
-    "Crystal Marull": {
-        "avgRating": 4,
-        "avgDifficulty": 3.2,
-        "professorID": 2293674
-    },
-    "Anand Paul": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 3.5,
-        "professorID": 1947058
-    },
-    "David Keellings": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2,
-        "professorID": 1569905
-    },
-    "Laura Cruz Castro": {
-        "avgRating": 4.5,
-        "avgDifficulty": 3,
-        "professorID": 2840256
-    },
-    "Demi Zhang": {
-        "avgRating": 5,
-        "avgDifficulty": 1.3,
-        "professorID": 2978024
-    },
-    "Paola Uparela": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 3.5,
-        "professorID": 2585522
-    },
-    "Simon Lopez D'Sola": {
-        "avgRating": 2.6,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 1889472
-    },
-    "Kyla Mcmullen": {
-        "avgRating": 2.4000000000000004,
-        "avgDifficulty": 3.6,
-        "professorID": 2035683
-    },
-    "Ryan Good": {
-        "avgRating": 3.7,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 1538749
-    },
-    "Gene Witmer": {
-        "avgRating": 4,
-        "avgDifficulty": 3.7,
-        "professorID": 438067
-    },
-    "Daniel Connaughton": {
-        "avgRating": 4.9,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 563078
-    },
-    "Valerie Hampton": {
-        "avgRating": 1.3,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 2438711
-    },
-    "Molly Gardner": {
-        "avgRating": 3.7,
-        "avgDifficulty": 3.1,
-        "professorID": 2691063
-    },
-    "Alicia Petersen": {
-        "avgRating": 1.6,
-        "avgDifficulty": 3.2,
-        "professorID": 2930198
-    },
-    "Amanda Subalusky": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 3091999
-    },
-    "Jason Meneely": {
-        "avgRating": 4.5,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 1630462
-    },
-    "Kelsi Matwick": {
-        "avgRating": 4.5,
-        "avgDifficulty": 1.3,
-        "professorID": 2740792
-    },
-    "Santiago Kember": {
-        "avgRating": 4,
-        "avgDifficulty": 2,
-        "professorID": 2926738
-    },
-    "Nicole Marlow": {
-        "avgRating": 2,
-        "avgDifficulty": 3,
-        "professorID": 2050926
-    },
-    "Bala Rathinasabapathi": {
-        "avgRating": 4.5,
-        "avgDifficulty": 1.4000000000000001,
-        "professorID": 564192
-    },
-    "Ravi Ghadge": {
-        "avgRating": 4.4,
-        "avgDifficulty": 1.8,
-        "professorID": 2855489
-    },
-    "Robert McKenna": {
-        "avgRating": 5,
-        "avgDifficulty": 2.6,
-        "professorID": 1148006
-    },
-    "Juliana Sanin": {
-        "avgRating": 3.2,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 2614569
-    },
-    "Elias Dinopoulos": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 2.7,
-        "professorID": 1054400
-    },
-    "Mark Reid": {
-        "avgRating": 3.2,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 776686
-    },
-    "Mariela Pajuelo": {
-        "avgRating": 1.8,
-        "avgDifficulty": 3,
-        "professorID": 2680608
-    },
-    "Maria Ripol": {
-        "avgRating": 3.6,
-        "avgDifficulty": 3,
-        "professorID": 154463
-    },
-    "Lisa Scarton": {
-        "avgRating": 4,
-        "avgDifficulty": 1,
-        "professorID": 2332954
-    },
-    "Ana Siljak": {
-        "avgRating": 3.5,
-        "avgDifficulty": 3,
-        "professorID": 3037342
-    },
-    "Robert Wagman": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 2,
-        "professorID": 171174
-    },
-    "Robert Spielbauer": {
-        "avgRating": 4.9,
-        "avgDifficulty": 2.4000000000000004,
-        "professorID": 2637356
-    },
-    "Jaime Little": {
-        "avgRating": 5,
-        "avgDifficulty": 1,
-        "professorID": 2273580
-    },
-    "James Goodwin": {
-        "avgRating": 5,
-        "avgDifficulty": 2.7,
-        "professorID": 579077
-    },
-    "Amber Emanuel": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 1.7000000000000002,
-        "professorID": 2032674
-    },
-    "Joy Gabrielli": {
-        "avgRating": 4.4,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 2503531
-    },
-    "Jeffrey Harrison": {
-        "avgRating": 4.2,
-        "avgDifficulty": 2.4000000000000004,
-        "professorID": 623990
-    },
-    "Patrick Carmichael": {
-        "avgRating": 3.7,
-        "avgDifficulty": 3.7,
-        "professorID": 2525231
-    },
-    "Michael Ryngaert": {
-        "avgRating": 3.2,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 2337533
-    },
-    "Matthew Sowcik": {
-        "avgRating": 4.5,
-        "avgDifficulty": 1.3,
-        "professorID": 2187871
-    },
-    "Patricia Durning": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 1355783
-    },
-    "Jasmin Arakawa": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2298402
-    },
-    "Spyros Svoronos": {
-        "avgRating": 4.5,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 819396
-    },
-    "Siddharth Thakur": {
-        "avgRating": 2.3000000000000003,
-        "avgDifficulty": 3.6,
-        "professorID": 1965580
-    },
-    "Matthew Traum": {
-        "avgRating": 4.5,
-        "avgDifficulty": 4.1000000000000005,
-        "professorID": 2677211
-    },
-    "Jennifer Coenen": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 472368
-    },
-    "Todd Palmer": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.6,
-        "professorID": 925753
-    },
-    "Amie Imler": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2.7,
-        "professorID": 2447978
-    },
-    "Todd Thrift": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 131426
-    },
-    "Peter Sprowls": {
-        "avgRating": 5,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2397823
-    },
-    "KRISTIN JOYS": {
-        "avgRating": 2.1,
-        "avgDifficulty": 3.9000000000000004,
-        "professorID": 2547814
-    },
-    "Sergey Klimenko": {
-        "avgRating": 5,
-        "avgDifficulty": 4,
-        "professorID": 2985566
-    },
-    "David Groisser": {
-        "avgRating": 2.6,
-        "avgDifficulty": 4.7,
-        "professorID": 8154
-    },
-    "John Aris": {
-        "avgRating": 3.3000000000000003,
-        "avgDifficulty": 4.3,
-        "professorID": 2666951
-    },
-    "Christopher Falk": {
-        "avgRating": 2.8000000000000003,
-        "avgDifficulty": 4.1000000000000005,
-        "professorID": 1750260
-    },
-    "Keri Matwick": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 1.2000000000000002,
-        "professorID": 2906382
-    },
-    "Taylor Morris": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 3010938
-    },
-    "Andrew Rosenberg": {
-        "avgRating": 4,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 2526799
-    },
-    "Estelle Martin": {
-        "avgRating": 4,
-        "avgDifficulty": 1.3,
-        "professorID": 2689653
-    },
-    "Bridget Baker": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2,
-        "professorID": 2960416
-    },
-    "Kyle Mendes": {
-        "avgRating": 4.9,
-        "avgDifficulty": 1.4000000000000001,
-        "professorID": 2784351
-    },
-    "Jason Nowell": {
-        "avgRating": 2.7,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 2035844
-    },
-    "Debjani Das": {
-        "avgRating": 5,
-        "avgDifficulty": 1.5,
-        "professorID": 2895040
-    },
-    "Misti Sharp": {
-        "avgRating": 3.6,
-        "avgDifficulty": 3.1,
-        "professorID": 2168679
-    },
-    "Edo Navot": {
-        "avgRating": 3.7,
-        "avgDifficulty": 2.7,
-        "professorID": 2814775
-    },
-    "Florin Curta": {
-        "avgRating": 3.2,
-        "avgDifficulty": 3.7,
-        "professorID": 140280
-    },
-    "Alireza Entezari": {
-        "avgRating": 2.9000000000000004,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 1669386
-    },
-    "Melissa Jones": {
-        "avgRating": 4.5,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 920550
-    },
-    "Jason Portmess": {
-        "avgRating": 3.3000000000000003,
-        "avgDifficulty": 4.5,
-        "professorID": 515620
-    },
-    "Jon Stewart": {
-        "avgRating": 4.4,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 585807
-    },
-    "Charlie Mitchell": {
-        "avgRating": 3.7,
-        "avgDifficulty": 2.4000000000000004,
-        "professorID": 2644882
-    },
-    "AJ Jung": {
-        "avgRating": 3.3000000000000003,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2816941
-    },
-    "Mack Thetford": {
-        "avgRating": 2.5,
-        "avgDifficulty": 4.5,
-        "professorID": 2623329
-    },
-    "Marc Chevrette": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 1.9000000000000001,
-        "professorID": 2882677
+        "professorID": 1072192
     },
     "Lesley Gamble": {
         "avgRating": 3.9000000000000004,
         "avgDifficulty": 2.6,
         "professorID": 1010927
     },
-    "Anthea Behm": {
-        "avgRating": 3,
-        "avgDifficulty": 2,
-        "professorID": 2665795
+    "William Davis": {
+        "avgRating": 1.8,
+        "avgDifficulty": 3.5,
+        "professorID": 3022578
     },
-    "Laura Acosta": {
-        "avgRating": 4.7,
-        "avgDifficulty": 1.9000000000000001,
-        "professorID": 2234863
+    "Leon Brown": {
+        "avgRating": 2.2,
+        "avgDifficulty": 3.5,
+        "professorID": 3126104
     },
-    "Sarah Gamble": {
-        "avgRating": 2.3000000000000003,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 2594246
+    "Baba Vemuri": {
+        "avgRating": 2.6,
+        "avgDifficulty": 4.4,
+        "professorID": 238338
     },
-    "Charles Parks": {
-        "avgRating": 4.2,
+    "Charles Martin": {
+        "avgRating": 3.1,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 171485
+    },
+    "Robert Ray": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 705683
+    },
+    "Daniel Contreras": {
+        "avgRating": 1.7000000000000002,
+        "avgDifficulty": 3.7,
+        "professorID": 2804956
+    },
+    "Brian Odegaard": {
+        "avgRating": 5,
+        "avgDifficulty": 2.7,
+        "professorID": 2540208
+    },
+    "Praveen Pathak": {
+        "avgRating": 3.7,
         "avgDifficulty": 3.2,
-        "professorID": 811133
-    },
-    "Vincent Tocco": {
-        "avgRating": 4.2,
-        "avgDifficulty": 4,
-        "professorID": 2436488
-    },
-    "Brittany Taylor": {
-        "avgRating": 3.3000000000000003,
-        "avgDifficulty": 3,
-        "professorID": 2839895
-    },
-    "Laurel Nesbit": {
-        "avgRating": 4,
-        "avgDifficulty": 3,
-        "professorID": 2614714
-    },
-    "Kwai-Lee Chui": {
-        "avgRating": 4.5,
-        "avgDifficulty": 3.1,
-        "professorID": 320469
-    },
-    "Anthony Auletta": {
-        "avgRating": 4.2,
-        "avgDifficulty": 3.6,
-        "professorID": 2593760
+        "professorID": 320752
     },
     "Grant Jones": {
         "avgRating": 5,
         "avgDifficulty": 1.5,
         "professorID": 2721382
     },
-    "Noah Ellis": {
-        "avgRating": 4.5,
-        "avgDifficulty": 1,
-        "professorID": 2813284
-    },
-    "Julia Varnes": {
-        "avgRating": 4.1000000000000005,
+    "Aditi Mukherjee": {
+        "avgRating": 3.8000000000000003,
         "avgDifficulty": 2.2,
-        "professorID": 1960771
-    },
-    "Denise Schentrup": {
-        "avgRating": 4,
-        "avgDifficulty": 5,
-        "professorID": 1513025
-    },
-    "EMILY JOHNSON": {
-        "avgRating": 3.2,
-        "avgDifficulty": 3,
-        "professorID": 2461609
-    },
-    "Daniel Stepp": {
-        "avgRating": 3,
-        "avgDifficulty": 2,
-        "professorID": 2361638
-    },
-    "Alberto Perez": {
-        "avgRating": 2.7,
-        "avgDifficulty": 3.6,
-        "professorID": 2817772
-    },
-    "Anthony Coman": {
-        "avgRating": 3.7,
-        "avgDifficulty": 2.7,
-        "professorID": 1682921
-    },
-    "Anil Rao": {
-        "avgRating": 4,
-        "avgDifficulty": 4.1000000000000005,
-        "professorID": 929071
-    },
-    "Kelley Gudahl": {
-        "avgRating": 1,
-        "avgDifficulty": 4,
-        "professorID": 2784227
-    },
-    "James Vogl": {
-        "avgRating": 2.6,
-        "avgDifficulty": 3.5,
-        "professorID": 2006319
-    },
-    "Max Walzer": {
-        "avgRating": 4,
-        "avgDifficulty": 1,
-        "professorID": 3084313
-    },
-    "Jodi Lane": {
-        "avgRating": 3.9000000000000004,
-        "avgDifficulty": 3.1,
-        "professorID": 257221
-    },
-    "James Hobert": {
-        "avgRating": 3.6,
-        "avgDifficulty": 4.1000000000000005,
-        "professorID": 1779521
-    },
-    "John Maze": {
-        "avgRating": 4.5,
-        "avgDifficulty": 1.9000000000000001,
-        "professorID": 342794
-    },
-    "William Schap": {
-        "avgRating": 5,
-        "avgDifficulty": 2.5,
-        "professorID": 2294428
-    },
-    "Xiaochen Duan": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 3006100
-    },
-    "Carissa Nicholson": {
-        "avgRating": 1.9000000000000001,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 2478274
-    },
-    "Lyle Brenner": {
-        "avgRating": 3.1,
-        "avgDifficulty": 3.2,
-        "professorID": 201224
-    },
-    "Steven Thomas": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 1.5,
-        "professorID": 1477354
-    },
-    "Richard Tovar": {
-        "avgRating": 4,
-        "avgDifficulty": 3,
-        "professorID": 3059025
-    },
-    "Marit Ostebo": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2.1,
-        "professorID": 2134473
-    },
-    "Bron Taylor": {
-        "avgRating": 1.9000000000000001,
-        "avgDifficulty": 4.6000000000000005,
-        "professorID": 986640
-    },
-    "Eben Broadbent": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.2,
-        "professorID": 2255662
-    },
-    "Brian Harfe": {
-        "avgRating": 4.5,
-        "avgDifficulty": 1.9000000000000001,
-        "professorID": 2286729
-    },
-    "Sierra Calhoun-Pollard": {
-        "avgRating": 4,
-        "avgDifficulty": 3.5,
-        "professorID": 2795027
-    },
-    "Peter Kima": {
-        "avgRating": 3.6,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 903093
-    },
-    "Richard Dickinson": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2782388
-    },
-    "Gail Fanucci": {
-        "avgRating": 3.9000000000000004,
-        "avgDifficulty": 2.6,
-        "professorID": 584841
-    },
-    "Jenna Gonzalez": {
-        "avgRating": 5,
-        "avgDifficulty": 1.1,
-        "professorID": 2682931
-    },
-    "Ann Atwater": {
-        "avgRating": 1.5,
-        "avgDifficulty": 4.3,
-        "professorID": 2965847
-    },
-    "Lyle Buss": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2958437
-    },
-    "Naibi Marinas": {
-        "avgRating": 2.9000000000000004,
-        "avgDifficulty": 3.5,
-        "professorID": 1021346
-    },
-    "Chunmei Wang": {
-        "avgRating": 1.5,
-        "avgDifficulty": 3,
-        "professorID": 2723004
-    },
-    "Scott Rane": {
-        "avgRating": 5,
-        "avgDifficulty": 2.5,
-        "professorID": 3033851
-    },
-    "Eric Wright": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 3025343
-    },
-    "Edwin Marte": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 2.1,
-        "professorID": 2740590
-    },
-    "Namodhi Wijerathne": {
-        "avgRating": 2,
-        "avgDifficulty": 3,
-        "professorID": 2644428
-    },
-    "Michael Martinez": {
-        "avgRating": 4,
-        "avgDifficulty": 2.5,
-        "professorID": 133222
-    },
-    "Sarah Morais": {
-        "avgRating": 5,
-        "avgDifficulty": 1.5,
-        "professorID": 2857805
-    },
-    "Xiaoguang Zhang": {
-        "avgRating": 2.6,
-        "avgDifficulty": 3.7,
-        "professorID": 2864952
-    },
-    "Charles Sims": {
-        "avgRating": 4.9,
-        "avgDifficulty": 1.9000000000000001,
-        "professorID": 1167223
-    },
-    "Andrea Goncher": {
-        "avgRating": 4.2,
-        "avgDifficulty": 2.1,
-        "professorID": 2615464
-    },
-    "Lerah Sutton": {
-        "avgRating": 5,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 1657605
-    },
-    "Rachel Grant": {
-        "avgRating": 2.6,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 2563803
-    },
-    "Ziting He": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 3088404
-    },
-    "Malay Ghosh": {
-        "avgRating": 1.3,
-        "avgDifficulty": 4.3,
-        "professorID": 2679748
-    },
-    "Terri Craig": {
-        "avgRating": 4.5,
-        "avgDifficulty": 2.5,
-        "professorID": 2550991
-    },
-    "James Jawitz": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 1570887
-    },
-    "Yakubu Bitrus": {
-        "avgRating": 4,
-        "avgDifficulty": 1.6,
-        "professorID": 3058475
-    },
-    "Suzanne Chapman": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 2287157
-    },
-    "Scott Wilson": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 1.5,
-        "professorID": 1317486
-    },
-    "Jessica Harland-Jacobs": {
-        "avgRating": 4,
-        "avgDifficulty": 3.1,
-        "professorID": 184045
-    },
-    "Asli Odabasi": {
-        "avgRating": 3.9000000000000004,
-        "avgDifficulty": 2,
-        "professorID": 2263127
-    },
-    "Jonathan Bloch": {
-        "avgRating": 1.3,
-        "avgDifficulty": 4.5,
-        "professorID": 797262
-    },
-    "Catherine Tucker": {
-        "avgRating": 4.5,
-        "avgDifficulty": 2,
-        "professorID": 2746505
-    },
-    "Steven Shugan": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 2,
-        "professorID": 939478
-    },
-    "Derek Hunt": {
-        "avgRating": 5,
-        "avgDifficulty": 2.2,
-        "professorID": 2596978
-    },
-    "Leo Duan": {
-        "avgRating": 3.6,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 2430196
-    },
-    "Andrew Wehle": {
-        "avgRating": 3.1,
-        "avgDifficulty": 3.9000000000000004,
-        "professorID": 2360004
-    },
-    "Ginessa Mahar": {
-        "avgRating": 3.3000000000000003,
-        "avgDifficulty": 3.5,
-        "professorID": 2168843
-    },
-    "Chris Wilson": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2788800
-    },
-    "James Essegbey": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 931077
-    },
-    "Evangelos Christou": {
-        "avgRating": 4,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 2463907
-    },
-    "Benjamin Johnson": {
-        "avgRating": 3.7,
-        "avgDifficulty": 3.7,
-        "professorID": 2415148
-    },
-    "Satarupa Bhattacharjee": {
-        "avgRating": 2.6,
-        "avgDifficulty": 4.2,
-        "professorID": 3040432
-    },
-    "Robert Padovano": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.5,
-        "professorID": 2153217
-    },
-    "Carla Tierney": {
-        "avgRating": 5,
-        "avgDifficulty": 1.6,
-        "professorID": 3000594
-    },
-    "Justin Callaham": {
-        "avgRating": 4.2,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 2746391
-    },
-    "Bryce Catarelli": {
-        "avgRating": 5,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 2710162
-    },
-    "Conner Mullally": {
-        "avgRating": 4.3,
-        "avgDifficulty": 1.9000000000000001,
-        "professorID": 2658163
-    },
-    "Nicholas Coles": {
-        "avgRating": 5,
-        "avgDifficulty": 1.8,
-        "professorID": 3072848
-    },
-    "Khiem Tran": {
-        "avgRating": 3,
-        "avgDifficulty": 2,
-        "professorID": 2483080
-    },
-    "Sayar Karmakar": {
-        "avgRating": 2.6,
-        "avgDifficulty": 3.5,
-        "professorID": 2397230
-    },
-    "Rachel Slivon": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 1135332
-    },
-    "Jim Ross": {
-        "avgRating": 4.9,
-        "avgDifficulty": 3.6,
-        "professorID": 2008256
-    },
-    "Cynthia Barnett": {
-        "avgRating": 4.5,
-        "avgDifficulty": 4,
-        "professorID": 2146247
-    },
-    "Valeria Kleiman": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 4.5,
-        "professorID": 2418936
-    },
-    "Zhiyuan Wang": {
-        "avgRating": 4.2,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2509833
-    },
-    "Ann Wehmeyer": {
-        "avgRating": 2.9000000000000004,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 1277828
-    },
-    "Lillian Martinez": {
-        "avgRating": 5,
-        "avgDifficulty": 2.4000000000000004,
-        "professorID": 2580831
-    },
-    "James Parrino": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 3.5,
-        "professorID": 2021982
-    },
-    "Sebastian Elischer": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 3.1,
-        "professorID": 2162799
-    },
-    "Jamie Foster": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 1440341
-    },
-    "Marcus Kirk": {
-        "avgRating": 4.5,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 1433420
-    },
-    "Brigitte Weltman-Aron": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 897552
-    },
-    "Gabriela Hamerlinck": {
-        "avgRating": 4.5,
-        "avgDifficulty": 2.6,
-        "professorID": 2570510
-    },
-    "Wendell Cropper": {
-        "avgRating": 5,
-        "avgDifficulty": 4,
-        "professorID": 1546829
-    },
-    "Ryan Mears": {
-        "avgRating": 2.6,
-        "avgDifficulty": 3.7,
-        "professorID": 2319686
-    },
-    "Brian Avery": {
-        "avgRating": 4.9,
-        "avgDifficulty": 1.5,
-        "professorID": 2487760
-    },
-    "Mato Brautovic": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2160389
-    },
-    "Larry Muszynski": {
-        "avgRating": 4.2,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2032209
-    },
-    "Warren Dixon": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2.7,
-        "professorID": 1045636
-    },
-    "Ethan White": {
-        "avgRating": 5,
-        "avgDifficulty": 1,
-        "professorID": 2435755
-    },
-    "David Julian": {
-        "avgRating": 3.2,
-        "avgDifficulty": 4.1000000000000005,
-        "professorID": 162010
-    },
-    "Katerie Gladdys": {
-        "avgRating": 4,
-        "avgDifficulty": 1.7000000000000002,
-        "professorID": 2522146
-    },
-    "Nan Jiang": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 2911071
-    },
-    "Graciela Lorca": {
-        "avgRating": 3.1,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 1381846
-    },
-    "Yuan Sun": {
-        "avgRating": 3.3000000000000003,
-        "avgDifficulty": 1.5,
-        "professorID": 2987985
-    },
-    "Christopher Pryor": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2.7,
-        "professorID": 2065996
-    },
-    "Marcus Davis": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 2814443
-    },
-    "Christina Boucher": {
-        "avgRating": 3.3000000000000003,
-        "avgDifficulty": 3.9000000000000004,
-        "professorID": 2297813
-    },
-    "Erta Cenko": {
-        "avgRating": 4.9,
-        "avgDifficulty": 1.2000000000000002,
-        "professorID": 3034151
-    },
-    "Kevin Keating": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 421057
-    },
-    "Anita Marshall": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 1.6,
-        "professorID": 2606000
-    },
-    "Mathew Leibold": {
-        "avgRating": 2,
-        "avgDifficulty": 3,
-        "professorID": 2791385
-    },
-    "Stephen Mulkey": {
-        "avgRating": 3.9000000000000004,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 257574
-    },
-    "Francis Akanbi": {
-        "avgRating": 5,
-        "avgDifficulty": 2.2,
-        "professorID": 2808055
-    },
-    "Megan Cantrell": {
-        "avgRating": 5,
-        "avgDifficulty": 1.5,
-        "professorID": 2692145
-    },
-    "Rachel Mallinger": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2742281
-    },
-    "Derek Mann": {
-        "avgRating": 4,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 3040803
-    },
-    "Jerne Shapiro": {
-        "avgRating": 2.9000000000000004,
-        "avgDifficulty": 3.2,
-        "professorID": 2160471
-    },
-    "Selman Hershfield": {
-        "avgRating": 4.4,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 343755
-    },
-    "Anthony Smith": {
-        "avgRating": 4,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 2595939
-    },
-    "Haldun Aytug": {
-        "avgRating": 4.5,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 320757
-    },
-    "PAUL FULDA": {
-        "avgRating": 3,
-        "avgDifficulty": 4,
-        "professorID": 2722457
-    },
-    "James Collins": {
-        "avgRating": 2.4000000000000004,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 1268012
-    },
-    "Patrick Inglett": {
-        "avgRating": 1.7000000000000002,
-        "avgDifficulty": 4.3,
-        "professorID": 1136969
-    },
-    "Willard Hasty": {
-        "avgRating": 2.5,
-        "avgDifficulty": 5,
-        "professorID": 2366657
-    },
-    "Maryam Khorasani": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 3038830
-    },
-    "Antonio Faciola": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 3.9000000000000004,
-        "professorID": 2368430
-    },
-    "Tierney Shimansky": {
-        "avgRating": 5,
-        "avgDifficulty": 1,
-        "professorID": 2848734
-    },
-    "Myles Swann": {
-        "avgRating": 1.5,
-        "avgDifficulty": 1.5,
-        "professorID": 3095876
-    },
-    "Benjamin Wise": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 1364930
-    },
-    "Hui Zou": {
-        "avgRating": 2.5,
-        "avgDifficulty": 2.6,
-        "professorID": 469081
-    },
-    "May Mansy": {
-        "avgRating": 5,
-        "avgDifficulty": 2.5,
-        "professorID": 2874851
-    },
-    "Sean Niemi": {
-        "avgRating": 2.4000000000000004,
-        "avgDifficulty": 4.2,
-        "professorID": 2461621
-    },
-    "Crystal Tisby": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2902026
-    },
-    "Austin Vining": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 2386648
-    },
-    "Terry Harpold": {
-        "avgRating": 3.9000000000000004,
-        "avgDifficulty": 3.6,
-        "professorID": 134516
-    },
-    "Alison Reynolds": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.7,
-        "professorID": 1268167
-    },
-    "Joseph Meert": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2.7,
-        "professorID": 1161196
-    },
-    "Michelle Lefebvre": {
-        "avgRating": 5,
-        "avgDifficulty": 1.5,
-        "professorID": 2791942
-    },
-    "Liesel Hamilton": {
-        "avgRating": 3.5,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 3061812
-    },
-    "Vandana Baweja": {
-        "avgRating": 2.1,
-        "avgDifficulty": 3,
-        "professorID": 1350202
-    },
-    "Feng Yue": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.5,
-        "professorID": 2889191
-    },
-    "Hina Shaikh": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2838253
-    },
-    "Asli Baysal": {
-        "avgRating": 3.9000000000000004,
-        "avgDifficulty": 3.2,
-        "professorID": 2274580
-    },
-    "Kristen Apraiz": {
-        "avgRating": 5,
-        "avgDifficulty": 1.4000000000000001,
-        "professorID": 2269232
-    },
-    "Carlos Vallejos": {
-        "avgRating": 1,
-        "avgDifficulty": 5,
-        "professorID": 2388756
-    },
-    "Kejun Huang": {
-        "avgRating": 1.6,
-        "avgDifficulty": 3.6,
-        "professorID": 2664609
-    },
-    "Katrice Graham": {
-        "avgRating": 2.7,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2266049
-    },
-    "Patrick Baker": {
-        "avgRating": 2,
-        "avgDifficulty": 5,
-        "professorID": 2441929
-    },
-    "David Lindberg": {
-        "avgRating": 4.4,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 2155075
-    },
-    "Lisa McElwee-White": {
-        "avgRating": 3.6,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 380431
-    },
-    "James Estrada": {
-        "avgRating": 3,
-        "avgDifficulty": 2,
-        "professorID": 2868447
-    },
-    "Jared Tanner": {
-        "avgRating": 5,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2553762
-    },
-    "Angelika Neitzel": {
-        "avgRating": 3.7,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2882953
-    },
-    "Taryrn Brown": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2511463
-    },
-    "Holly Raynard": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 1005000
-    },
-    "Angeleah Browdy": {
-        "avgRating": 1.5,
-        "avgDifficulty": 3,
-        "professorID": 2752998
-    },
-    "Steven Bruner": {
-        "avgRating": 2.8000000000000003,
-        "avgDifficulty": 4,
-        "professorID": 2536738
-    },
-    "Bart Schutzman": {
-        "avgRating": 4.3,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 2600630
-    },
-    "Maxim Dolinsky": {
-        "avgRating": 2.8000000000000003,
-        "avgDifficulty": 4.4,
-        "professorID": 2936871
-    },
-    "Amie Baisley": {
-        "avgRating": 2.5,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 2584667
-    },
-    "Colin Smith": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.1,
-        "professorID": 1936251
-    },
-    "Monica Webb": {
-        "avgRating": 2.4000000000000004,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 1019790
-    },
-    "Stephanie Smith": {
-        "avgRating": 2.7,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 452993
-    },
-    "Oluwatobi Alawode": {
-        "avgRating": 3.3000000000000003,
-        "avgDifficulty": 1.3,
-        "professorID": 2871992
-    },
-    "MEGAN MCVAY": {
-        "avgRating": 3,
-        "avgDifficulty": 3.5,
-        "professorID": 2448495
-    },
-    "Joel Mcquagge": {
-        "avgRating": 5,
-        "avgDifficulty": 1.3,
-        "professorID": 1600172
-    },
-    "Xiao-Xiao Zhang": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 3.5,
-        "professorID": 2720090
-    },
-    "Sabine Grunwald": {
-        "avgRating": 1.5,
-        "avgDifficulty": 5,
-        "professorID": 2090122
-    },
-    "Sharon Austin": {
-        "avgRating": 4.5,
-        "avgDifficulty": 2.1,
-        "professorID": 262224
-    },
-    "Gaia Zori": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 2.4000000000000004,
-        "professorID": 2824181
-    },
-    "Ashlee Ossiboff": {
-        "avgRating": 3.1,
-        "avgDifficulty": 2.6,
-        "professorID": 2584003
-    },
-    "Fatimah Tuggar": {
-        "avgRating": 1.1,
-        "avgDifficulty": 4.7,
-        "professorID": 2904440
-    },
-    "Lyndal Grant": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 2.1,
-        "professorID": 2747505
-    },
-    "Jack Kugelmass": {
-        "avgRating": 4.9,
-        "avgDifficulty": 1,
-        "professorID": 1074860
-    },
-    "Eleni Bozia": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 600143
-    },
-    "John Cooper": {
-        "avgRating": 3,
-        "avgDifficulty": 4,
-        "professorID": 2583832
-    },
-    "Julian Michele": {
-        "avgRating": 1.8,
-        "avgDifficulty": 4,
-        "professorID": 2893786
-    },
-    "Gustavo Cortes": {
-        "avgRating": 3.6,
-        "avgDifficulty": 4.1000000000000005,
-        "professorID": 2586126
-    },
-    "Yeongseon Jang": {
-        "avgRating": 4.7,
-        "avgDifficulty": 3.7,
-        "professorID": 3058554
-    },
-    "Nicole Kinbarovsky": {
-        "avgRating": 3.7,
-        "avgDifficulty": 1,
-        "professorID": 2900688
-    },
-    "Lisa Domenico": {
-        "avgRating": 4,
-        "avgDifficulty": 5,
-        "professorID": 2389977
-    },
-    "Bradford Daigneault": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2746390
-    },
-    "Alyssa Nunez": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2,
-        "professorID": 2719412
-    },
-    "Heather Stark": {
-        "avgRating": 3,
-        "avgDifficulty": 1.6,
-        "professorID": 2866918
-    },
-    "Cameron Buckner": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 3088315
-    },
-    "William Pelletier": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 1840970
-    },
-    "Sartaj Sahni": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 160740
-    },
-    "Brenda Smith": {
-        "avgRating": 3.6,
-        "avgDifficulty": 2.5,
-        "professorID": 829085
-    },
-    "Danling Fu": {
-        "avgRating": 2.6,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 993741
-    },
-    "Alexander Wong": {
-        "avgRating": 4.7,
-        "avgDifficulty": 1.3,
-        "professorID": 3048003
-    },
-    "Antarpreet Jutla": {
-        "avgRating": 1.3,
-        "avgDifficulty": 4.800000000000001,
-        "professorID": 2707355
-    },
-    "Yao-Chin Wang": {
-        "avgRating": 3.7,
-        "avgDifficulty": 2.7,
-        "professorID": 2812545
-    },
-    "Mitchell Knutson": {
-        "avgRating": 5,
-        "avgDifficulty": 3.5,
-        "professorID": 853038
-    },
-    "Nigel Newbutt": {
-        "avgRating": 5,
-        "avgDifficulty": 1.5,
-        "professorID": 3005749
-    },
-    "Lisa Platt": {
-        "avgRating": 2,
-        "avgDifficulty": 3.5,
-        "professorID": 2633795
-    },
-    "George Broadwell": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 2201984
-    },
-    "Hwayoung Cho": {
-        "avgRating": 1,
-        "avgDifficulty": 5,
-        "professorID": 2641763
-    },
-    "Aritram Dhar": {
-        "avgRating": 5,
-        "avgDifficulty": 1.3,
-        "professorID": 2991587
-    },
-    "Melissa Mellon": {
-        "avgRating": 4,
-        "avgDifficulty": 2.6,
-        "professorID": 665303
-    },
-    "Brian Child": {
-        "avgRating": 3.2,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 1806109
-    },
-    "Julia Choi": {
-        "avgRating": 3.5,
-        "avgDifficulty": 3,
-        "professorID": 2684556
-    },
-    "James Fairbanks": {
-        "avgRating": 3.5,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 2761191
-    },
-    "Regan Garner": {
-        "avgRating": 4.7,
-        "avgDifficulty": 1.5,
-        "professorID": 965267
-    },
-    "Mona Sayedul Huq": {
-        "avgRating": 4.3,
-        "avgDifficulty": 1,
-        "professorID": 2792589
-    },
-    "Hannah Alarian": {
-        "avgRating": 3.7,
-        "avgDifficulty": 4.3,
-        "professorID": 2588062
-    },
-    "Akintunde Akinyemi": {
-        "avgRating": 4.4,
-        "avgDifficulty": 1.5,
-        "professorID": 964309
-    },
-    "Kimberly Stubbs": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 2995869
-    },
-    "Jessica Marsh": {
-        "avgRating": 4,
-        "avgDifficulty": 3,
-        "professorID": 2273519
-    },
-    "Eric Triplett": {
-        "avgRating": 1.1,
-        "avgDifficulty": 4.6000000000000005,
-        "professorID": 1715554
-    },
-    "Heather Ray": {
-        "avgRating": 2.9000000000000004,
-        "avgDifficulty": 4,
-        "professorID": 1643652
-    },
-    "Benjamin Baiser": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 2098640
-    },
-    "Heather Gonyeau": {
-        "avgRating": 3,
-        "avgDifficulty": 3.5,
-        "professorID": 3012184
-    },
-    "Sara Rampazzi": {
-        "avgRating": 2.3000000000000003,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 2781186
-    },
-    "Myoseon Jang": {
-        "avgRating": 1.8,
-        "avgDifficulty": 4.1000000000000005,
-        "professorID": 1395080
-    },
-    "Bewuket Tefera": {
-        "avgRating": 5,
-        "avgDifficulty": 1.8,
-        "professorID": 2895041
-    },
-    "Kevin Jones": {
-        "avgRating": 4.4,
-        "avgDifficulty": 2.6,
-        "professorID": 2187882
-    },
-    "Jeremiah Blanchard": {
-        "avgRating": 4,
-        "avgDifficulty": 3.9000000000000004,
-        "professorID": 2273667
-    },
-    "Isa Garcia-Rose": {
-        "avgRating": 3.6,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 371363
-    },
-    "Kenneth Sassaman": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 1.9000000000000001,
-        "professorID": 160580
-    },
-    "Daron Dean": {
-        "avgRating": 4.5,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 1873943
-    },
-    "Jamie Garner": {
-        "avgRating": 3.7,
-        "avgDifficulty": 3,
-        "professorID": 2469970
-    },
-    "Amr Abd-Elrahman": {
-        "avgRating": 3.3000000000000003,
-        "avgDifficulty": 3,
-        "professorID": 1546822
-    },
-    "Kutsal Dogan": {
-        "avgRating": 4,
-        "avgDifficulty": 3,
-        "professorID": 2704225
-    },
-    "Marina Klimenko": {
-        "avgRating": 2.7,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 1840320
-    },
-    "Hyojin Kim": {
-        "avgRating": 2.3000000000000003,
-        "avgDifficulty": 4.1000000000000005,
-        "professorID": 596757
-    },
-    "Barbara Mennel": {
-        "avgRating": 4.2,
-        "avgDifficulty": 2.7,
-        "professorID": 967598
-    },
-    "Carlos Suarez": {
-        "avgRating": 4,
-        "avgDifficulty": 2.4000000000000004,
-        "professorID": 3010283
-    },
-    "Marian Borg": {
-        "avgRating": 4.2,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 413437
-    },
-    "Allen Shamsi": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2,
-        "professorID": 2901623
-    },
-    "Brent Berthy": {
-        "avgRating": 3.5,
-        "avgDifficulty": 3,
-        "professorID": 2761292
-    },
-    "Katherine Serafin": {
-        "avgRating": 3.5,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 3002435
-    },
-    "Matt Gitzendanner": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 1,
-        "professorID": 2759690
-    },
-    "Sylvie Blum": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2.6,
-        "professorID": 549098
-    },
-    "Jennifer Rea": {
-        "avgRating": 4.7,
-        "avgDifficulty": 1.7000000000000002,
-        "professorID": 3046986
-    },
-    "Karim Oweiss": {
-        "avgRating": 2.3000000000000003,
-        "avgDifficulty": 4,
-        "professorID": 2477985
-    },
-    "Matt Friedl": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 2.1,
-        "professorID": 2942518
-    },
-    "Woochoel Shin": {
-        "avgRating": 2,
-        "avgDifficulty": 4.4,
-        "professorID": 2704222
-    },
-    "Jing Pan": {
-        "avgRating": 2.9000000000000004,
-        "avgDifficulty": 4,
-        "professorID": 2590570
-    },
-    "Bethany Zumwalde": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 3097115
-    },
-    "Zhihui Fang": {
-        "avgRating": 1.1,
-        "avgDifficulty": 4,
-        "professorID": 1367901
-    },
-    "Jessica Sheffield": {
-        "avgRating": 2.4000000000000004,
-        "avgDifficulty": 3,
-        "professorID": 3010553
-    },
-    "Brenda Chalfin": {
-        "avgRating": 2.7,
-        "avgDifficulty": 3.2,
-        "professorID": 264441
-    },
-    "Whitney Stoppel": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 2436936
-    },
-    "Sarah Moeller": {
-        "avgRating": 2.4000000000000004,
-        "avgDifficulty": 3.1,
-        "professorID": 2764964
-    },
-    "Amanda Maxey": {
-        "avgRating": 5,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 2666966
-    },
-    "Cindy Dosch": {
-        "avgRating": 5,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 2824228
-    },
-    "Scott Taylor": {
-        "avgRating": 3.5,
-        "avgDifficulty": 2.7,
-        "professorID": 3020840
-    },
-    "Jonathan Brooks": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 2346349
-    },
-    "Ethan Rutter": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 3045882
-    },
-    "Rodrigo Borges": {
-        "avgRating": 3.5,
-        "avgDifficulty": 2.7,
-        "professorID": 2499533
-    },
-    "David Holmes": {
-        "avgRating": 5,
-        "avgDifficulty": 2.5,
-        "professorID": 2789540
-    },
-    "Anthony Gonzalez": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 3.2,
-        "professorID": 829636
-    },
-    "Frank Garvan": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 3,
-        "professorID": 59335
-    },
-    "Ashlyn Hale": {
-        "avgRating": 3.3000000000000003,
-        "avgDifficulty": 3.6,
-        "professorID": 2936633
-    },
-    "Scott Cinel": {
-        "avgRating": 4,
-        "avgDifficulty": 3,
-        "professorID": 2765123
-    },
-    "Bryon Moraski": {
-        "avgRating": 3.5,
-        "avgDifficulty": 3.9000000000000004,
-        "professorID": 108713
-    },
-    "Andrey Korytov": {
-        "avgRating": 2.4000000000000004,
-        "avgDifficulty": 4.2,
-        "professorID": 374372
-    },
-    "Cheng Yu": {
-        "avgRating": 3,
-        "avgDifficulty": 2.5,
-        "professorID": 2404833
-    },
-    "Chelsea Cantrell": {
-        "avgRating": 3.1,
-        "avgDifficulty": 3.5,
-        "professorID": 2184840
-    },
-    "Zachary Selden": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 985163
-    },
-    "Ryan Duffy": {
-        "avgRating": 4.7,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 1319446
-    },
-    "Angela Bacsik": {
-        "avgRating": 2.3000000000000003,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 1784549
-    },
-    "Colleen Rua": {
-        "avgRating": 5,
-        "avgDifficulty": 2.5,
-        "professorID": 2546709
-    },
-    "Sara Pollock": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 2428855
-    },
-    "Mai Frndjibachian": {
-        "avgRating": 4.2,
-        "avgDifficulty": 3.2,
-        "professorID": 2946267
-    },
-    "Sonia Singh": {
-        "avgRating": 3.5,
-        "avgDifficulty": 4.4,
-        "professorID": 1687622
-    },
-    "Barry Hartz": {
-        "avgRating": 5,
-        "avgDifficulty": 3,
-        "professorID": 2493920
-    },
-    "Ghatu Subhash": {
-        "avgRating": 4.3,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 1127463
-    },
-    "Douglas Spearot": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 3.7,
-        "professorID": 2232885
-    },
-    "Linda Clarke": {
-        "avgRating": 2.2,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 1549493
-    },
-    "Shani Kerr": {
-        "avgRating": 4.5,
-        "avgDifficulty": 2.1,
-        "professorID": 2687144
-    },
-    "Curtis Taylor": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 1449486
-    },
-    "Laura Dedenbach": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 2.6,
-        "professorID": 2208251
-    },
-    "Christopher Ferraro": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 3,
-        "professorID": 1570074
-    },
-    "Stephen Miller": {
-        "avgRating": 3.6,
-        "avgDifficulty": 3.9000000000000004,
-        "professorID": 1129277
-    },
-    "Joann Mossa": {
-        "avgRating": 4.4,
-        "avgDifficulty": 3,
-        "professorID": 785218
-    },
-    "James Fulcher": {
-        "avgRating": 4.4,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 2709076
-    },
-    "Youping Chen": {
-        "avgRating": 2.6,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 1227892
-    },
-    "Joseph Spillane": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2.6,
-        "professorID": 108727
-    },
-    "Baibhab Chatterjee": {
-        "avgRating": 4.7,
-        "avgDifficulty": 2.7,
-        "professorID": 2910273
-    },
-    "Maria Esterline": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2688014
-    },
-    "Eric Kligerman": {
-        "avgRating": 4.7,
-        "avgDifficulty": 2.7,
-        "professorID": 546819
-    },
-    "Kevin Butler": {
-        "avgRating": 4,
-        "avgDifficulty": 2.5,
-        "professorID": 3014213
-    },
-    "Jay Hmielowski": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 2759746
-    },
-    "Glenn Kepic": {
-        "avgRating": 4,
-        "avgDifficulty": 1,
-        "professorID": 2301464
-    },
-    "Liang Mao": {
-        "avgRating": 3.8000000000000003,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 1653972
-    },
-    "Tharanga Rajapakshe": {
-        "avgRating": 1.9000000000000001,
-        "avgDifficulty": 2.9000000000000004,
-        "professorID": 2235037
-    },
-    "Kirk Ziegler": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 4.3,
-        "professorID": 819398
-    },
-    "Lori Knackstedt": {
-        "avgRating": 3,
-        "avgDifficulty": 4.4,
-        "professorID": 1855410
-    },
-    "Yoonseok Lee": {
-        "avgRating": 3.2,
-        "avgDifficulty": 3.8000000000000003,
-        "professorID": 838750
-    },
-    "Jennifer Bridge": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 2885229
-    },
-    "Sadie Ryan": {
-        "avgRating": 4.4,
-        "avgDifficulty": 3,
-        "professorID": 2007337
-    },
-    "Alioune Sow": {
-        "avgRating": 4.5,
-        "avgDifficulty": 2.7,
-        "professorID": 647527
-    },
-    "John Kramer": {
-        "avgRating": 2.7,
-        "avgDifficulty": 2.2,
-        "professorID": 2715559
-    },
-    "Pietro Bianchi": {
-        "avgRating": 5,
-        "avgDifficulty": 2.6,
-        "professorID": 2560651
-    },
-    "Ranga Narayanan": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 3,
-        "professorID": 62919
-    },
-    "Arunava Banerjee": {
-        "avgRating": 4.4,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 443201
-    },
-    "Debbie Mason": {
-        "avgRating": 1,
-        "avgDifficulty": 2,
-        "professorID": 3063379
-    },
-    "Lei Zhang": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 3.6,
-        "professorID": 1592769
-    },
-    "Margaret Portillo": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.5,
-        "professorID": 1164302
-    },
-    "Zhongwu Guo": {
-        "avgRating": 3.1,
-        "avgDifficulty": 3.7,
-        "professorID": 2370010
-    },
-    "Roger Maioli": {
-        "avgRating": 3,
-        "avgDifficulty": 4,
-        "professorID": 2175644
-    },
-    "Rich\u00e9 Barnes": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 2901414
-    },
-    "Charles Gattone": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 3.1,
-        "professorID": 109852
-    },
-    "Amy Martinelli": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2.1,
-        "professorID": 1058448
-    },
-    "Aida Hozic": {
-        "avgRating": 3.3000000000000003,
-        "avgDifficulty": 3.1,
-        "professorID": 160789
-    },
-    "Erin Alvarez": {
-        "avgRating": 3.7,
-        "avgDifficulty": 2.1,
-        "professorID": 1167983
-    },
-    "Jamie Tayar": {
-        "avgRating": 5,
-        "avgDifficulty": 2,
-        "professorID": 2724427
-    },
-    "Ivy Munoko": {
-        "avgRating": 4.2,
-        "avgDifficulty": 3.6,
-        "professorID": 2795402
-    },
-    "Samuel Smidt": {
-        "avgRating": 4.5,
-        "avgDifficulty": 2,
-        "professorID": 2620475
-    },
-    "Michael Schadewald": {
-        "avgRating": 2.5,
-        "avgDifficulty": 4.3,
-        "professorID": 2292424
-    },
-    "Michael Gorham": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2.2,
-        "professorID": 229506
-    },
-    "Azadeh Jalali": {
-        "avgRating": 4,
-        "avgDifficulty": 1.5,
-        "professorID": 3060590
-    },
-    "Sadie Sanders": {
-        "avgRating": 4.2,
-        "avgDifficulty": 1.8,
-        "professorID": 400348
-    },
-    "Maggie Clifford": {
-        "avgRating": 4,
-        "avgDifficulty": 1.7000000000000002,
-        "professorID": 3027655
-    },
-    "Abigail Held": {
-        "avgRating": 3,
-        "avgDifficulty": 3.3000000000000003,
-        "professorID": 2744391
-    },
-    "Tamer Kahveci": {
-        "avgRating": 4.7,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 900753
-    },
-    "Brianna Blassneck": {
-        "avgRating": 4.2,
-        "avgDifficulty": 2,
-        "professorID": 2733595
-    },
-    "Anthony Farace": {
-        "avgRating": 4.6000000000000005,
-        "avgDifficulty": 2.5,
-        "professorID": 2806607
-    },
-    "Meredith Beaupre": {
-        "avgRating": 5,
-        "avgDifficulty": 1.3,
-        "professorID": 2836645
-    },
-    "Emily Miller-Cushon": {
-        "avgRating": 4.3,
-        "avgDifficulty": 2.3000000000000003,
-        "professorID": 2481700
-    },
-    "Michael O'Malley": {
-        "avgRating": 4,
-        "avgDifficulty": 2,
-        "professorID": 3063798
-    },
-    "Christopher McDevitt": {
-        "avgRating": 5,
-        "avgDifficulty": 3.5,
-        "professorID": 2761915
-    },
-    "Chris Gibson": {
-        "avgRating": 4.2,
-        "avgDifficulty": 2.6,
-        "professorID": 1131507
-    },
-    "Danielle Moreau": {
-        "avgRating": 5,
-        "avgDifficulty": 1,
-        "professorID": 2946639
-    },
-    "Jonathan Helton": {
-        "avgRating": 4,
-        "avgDifficulty": 3.5,
-        "professorID": 142640
-    },
-    "Peter Ifju": {
-        "avgRating": 4,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 328653
-    },
-    "Susan Hatch": {
-        "avgRating": 5,
-        "avgDifficulty": 3.2,
-        "professorID": 2977116
-    },
-    "Neha Rani": {
-        "avgRating": 2.1,
-        "avgDifficulty": 1.7000000000000002,
-        "professorID": 2982983
-    },
-    "Sean Adams": {
-        "avgRating": 4.800000000000001,
-        "avgDifficulty": 2.8000000000000003,
-        "professorID": 710120
-    },
-    "Long Xiao": {
-        "avgRating": 5,
-        "avgDifficulty": 1.7000000000000002,
-        "professorID": 3001366
-    },
-    "Anna Lankina": {
-        "avgRating": 3.4000000000000004,
-        "avgDifficulty": 3.2,
-        "professorID": 2526143
+        "professorID": 1412013
     },
     "Lisa Campbell": {
         "avgRating": 5,
         "avgDifficulty": 1,
         "professorID": 2700568
     },
-    "David Daegling": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 3.4000000000000004,
-        "professorID": 1233158
-    },
-    "Patrick Scanlon": {
-        "avgRating": 4.4,
-        "avgDifficulty": 2.6,
-        "professorID": 2846317
-    },
-    "Mysha Clarke": {
-        "avgRating": 5,
+    "Scott Siegel": {
+        "avgRating": 3.3000000000000003,
         "avgDifficulty": 2,
-        "professorID": 2792807
+        "professorID": 3032547
     },
-    "Yang Lin": {
-        "avgRating": 1.3,
+    "SANDIP RAY": {
+        "avgRating": 3,
+        "avgDifficulty": 1,
+        "professorID": 2812689
+    },
+    "Heather Gonyeau": {
+        "avgRating": 3,
         "avgDifficulty": 3.5,
-        "professorID": 3006139
+        "professorID": 3012184
     },
-    "Paige Glotzer": {
+    "Rob Moore": {
+        "avgRating": 2,
+        "avgDifficulty": 3,
+        "professorID": 2826079
+    },
+    "Chris Wilson": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 2788800
+    },
+    "Gunnar Heins": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 2.5,
+        "professorID": 2234401
+    },
+    "Ralena McDevitt": {
+        "avgRating": 5,
+        "avgDifficulty": 1.8,
+        "professorID": 2958598
+    },
+    "Eric Triplett": {
+        "avgRating": 1.1,
+        "avgDifficulty": 4.6000000000000005,
+        "professorID": 1715554
+    },
+    "Anne Seraphine": {
+        "avgRating": 3.1,
+        "avgDifficulty": 2.7,
+        "professorID": 387650
+    },
+    "Celeste Martinez": {
+        "avgRating": 1.8,
+        "avgDifficulty": 4.1000000000000005,
+        "professorID": 2406118
+    },
+    "Catherine Price": {
+        "avgRating": 4.3,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 2912817
+    },
+    "Kai Sun": {
+        "avgRating": 1,
+        "avgDifficulty": 3,
+        "professorID": 5068819
+    },
+    "Lisa Domenico": {
+        "avgRating": 4,
+        "avgDifficulty": 5,
+        "professorID": 2389977
+    },
+    "Esther Mullens": {
+        "avgRating": 2.7,
+        "avgDifficulty": 3.7,
+        "professorID": 2405688
+    },
+    "Matthew Hallett": {
+        "avgRating": 5,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 2742284
+    },
+    "Tom Zhang": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 3115262
+    },
+    "Khandker Muttalib": {
+        "avgRating": 2.7,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 2642691
+    },
+    "Xin Zhao": {
+        "avgRating": 2.8000000000000003,
+        "avgDifficulty": 2.5,
+        "professorID": 1180405
+    },
+    "JASON ALREAD": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 5164400
+    },
+    "George Broadwell": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2201984
+    },
+    "Rachel Mallinger": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 2742281
+    },
+    "My Thai": {
+        "avgRating": 1.6,
+        "avgDifficulty": 3.6,
+        "professorID": 898574
+    },
+    "Mallory Szymanski": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 2.7,
+        "professorID": 1914383
+    },
+    "Derek Farnsworth": {
+        "avgRating": 4.7,
+        "avgDifficulty": 2.7,
+        "professorID": 2243964
+    },
+    "Luis Rondan Vasquez": {
+        "avgRating": 5,
+        "avgDifficulty": 1.5,
+        "professorID": 2924130
+    },
+    "Klodiana Lanaj": {
+        "avgRating": 3.5,
+        "avgDifficulty": 3.5,
+        "professorID": 2446845
+    },
+    "Jonathan Bloch": {
+        "avgRating": 1.3,
+        "avgDifficulty": 4.5,
+        "professorID": 797262
+    },
+    "Roger Austin": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 1.9000000000000001,
+        "professorID": 1148388
+    },
+    "Julia Varnes": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 2.2,
+        "professorID": 1960771
+    },
+    "Meagan Frenzer": {
+        "avgRating": 4.3,
+        "avgDifficulty": 3.1,
+        "professorID": 2344108
+    },
+    "Michael Mcdonald": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 4,
+        "professorID": 2087938
+    },
+    "Greg Stitt": {
+        "avgRating": 4.7,
+        "avgDifficulty": 3.2,
+        "professorID": 1568357
+    },
+    "Jennifer Flom": {
+        "avgRating": 1,
+        "avgDifficulty": 4.3,
+        "professorID": 3000752
+    },
+    "Brian Malatesta": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 3,
+        "professorID": 2549543
+    },
+    "Anthony Manganaro": {
         "avgRating": 5,
         "avgDifficulty": 2,
-        "professorID": 3069570
+        "professorID": 2524003
+    },
+    "Kara Riggs": {
+        "avgRating": 4.7,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 2841834
+    },
+    "Rebecca Butcher": {
+        "avgRating": 3,
+        "avgDifficulty": 3.6,
+        "professorID": 1518621
+    },
+    "Jian Li": {
+        "avgRating": 2.6,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 932838
+    },
+    "Mike Foley": {
+        "avgRating": 4.4,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 133950
+    },
+    "Fernanda Bretones Lane": {
+        "avgRating": 4,
+        "avgDifficulty": 3.1,
+        "professorID": 2482924
+    },
+    "Natalie Asorey": {
+        "avgRating": 4,
+        "avgDifficulty": 3.5,
+        "professorID": 2447174
+    },
+    "Scott Robinson": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 839979
+    },
+    "Luis Alvarez-Castro": {
+        "avgRating": 3.2,
+        "avgDifficulty": 4,
+        "professorID": 1296741
+    },
+    "Deborah Amberson": {
+        "avgRating": 4.7,
+        "avgDifficulty": 2.5,
+        "professorID": 722921
+    },
+    "Teresa Cornacchione": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2960889
+    },
+    "Todd Palmer": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.6,
+        "professorID": 925753
+    },
+    "Courtney Boyd": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2785083
+    },
+    "Eloise Davies": {
+        "avgRating": 5,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 3092363
+    },
+    "John Aris": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 4.3,
+        "professorID": 2666951
+    },
+    "Badredine Arfi": {
+        "avgRating": 3.2,
+        "avgDifficulty": 2.7,
+        "professorID": 847788
+    },
+    "Austin Moss": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 3.1,
+        "professorID": 3063643
+    },
+    "Ana Siljak": {
+        "avgRating": 4,
+        "avgDifficulty": 3,
+        "professorID": 3037342
+    },
+    "Katerie Gladdys": {
+        "avgRating": 4,
+        "avgDifficulty": 1.7000000000000002,
+        "professorID": 2522146
+    },
+    "Sarah Doore": {
+        "avgRating": 3.9000000000000004,
+        "avgDifficulty": 3.5,
+        "professorID": 2730353
+    },
+    "Stephanie Wohlgemuth": {
+        "avgRating": 2.8000000000000003,
+        "avgDifficulty": 4.5,
+        "professorID": 1780488
+    },
+    "Stacey Liou": {
+        "avgRating": 3.1,
+        "avgDifficulty": 4.4,
+        "professorID": 2789481
+    },
+    "Matthew Terza": {
+        "avgRating": 3.1,
+        "avgDifficulty": 4.3,
+        "professorID": 2325973
+    },
+    "Catherine Tucker": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2,
+        "professorID": 2746505
+    },
+    "Scott Wilson": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 1.5,
+        "professorID": 1317486
+    },
+    "Anthony Auletta": {
+        "avgRating": 4.2,
+        "avgDifficulty": 3.5,
+        "professorID": 2593760
+    },
+    "Corbin Verschaeve": {
+        "avgRating": 2.7,
+        "avgDifficulty": 3.6,
+        "professorID": 3096075
+    },
+    "John Bromfield": {
+        "avgRating": 4.4,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 2200601
+    },
+    "Anita Anantharam": {
+        "avgRating": 4.2,
+        "avgDifficulty": 2.7,
+        "professorID": 973200
+    },
+    "STEVE TUFTS": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 2.7,
+        "professorID": 2432623
+    },
+    "Susan Bluck": {
+        "avgRating": 1.8,
+        "avgDifficulty": 4.2,
+        "professorID": 2333938
+    },
+    "Gabriela Hamerlinck": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2.6,
+        "professorID": 2570510
+    },
+    "Vandana Baweja": {
+        "avgRating": 2,
+        "avgDifficulty": 2.9000000000000004,
+        "professorID": 1350202
+    },
+    "Marc Chevrette": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 1.9000000000000001,
+        "professorID": 2882677
+    },
+    "David Keellings": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 2,
+        "professorID": 1569905
+    },
+    "Julia Morrisroe": {
+        "avgRating": 3.1,
+        "avgDifficulty": 2.7,
+        "professorID": 840808
+    },
+    "Liming Cai": {
+        "avgRating": 1.7000000000000002,
+        "avgDifficulty": 4.4,
+        "professorID": 3119085
+    },
+    "Aicha Ouzia": {
+        "avgRating": 1.4000000000000001,
+        "avgDifficulty": 4.7,
+        "professorID": 2323138
+    },
+    "Lora Levett": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2.6,
+        "professorID": 742709
+    },
+    "Erin Patrick": {
+        "avgRating": 4.5,
+        "avgDifficulty": 3.1,
+        "professorID": 1591254
+    },
+    "Kristian Estevez": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.5,
+        "professorID": 1380721
+    },
+    "Helene Blondeau": {
+        "avgRating": 4.2,
+        "avgDifficulty": 2.9000000000000004,
+        "professorID": 536714
+    },
+    "Erta Cenko": {
+        "avgRating": 4.9,
+        "avgDifficulty": 1.2000000000000002,
+        "professorID": 3034151
+    },
+    "Brian Roberts": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.5,
+        "professorID": 3053921
+    },
+    "James Vogl": {
+        "avgRating": 2.6,
+        "avgDifficulty": 3.5,
+        "professorID": 2006319
+    },
+    "Matthieu Felt": {
+        "avgRating": 5,
+        "avgDifficulty": 1.5,
+        "professorID": 2578357
+    },
+    "Jonathan Rick": {
+        "avgRating": 3.5,
+        "avgDifficulty": 3.2,
+        "professorID": 2563489
+    },
+    "Eric Schwartz": {
+        "avgRating": 3.1,
+        "avgDifficulty": 4.3,
+        "professorID": 23963
+    },
+    "John Yelton": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 3.6,
+        "professorID": 320468
+    },
+    "James Bunch": {
+        "avgRating": 5,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 2375909
+    },
+    "Ruby Lee": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 4.1000000000000005,
+        "professorID": 2595850
+    },
+    "Jeffrey Rudolf": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 3.1,
+        "professorID": 2736674
+    },
+    "Herman Lam": {
+        "avgRating": 3.9000000000000004,
+        "avgDifficulty": 3.1,
+        "professorID": 185740
+    },
+    "David Richardson": {
+        "avgRating": 3,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 1849163
+    },
+    "Bernard Hauser": {
+        "avgRating": 2.6,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 758878
+    },
+    "James Sullivan": {
+        "avgRating": 4.7,
+        "avgDifficulty": 1.8,
+        "professorID": 1074530
+    },
+    "Krishnaswami Alladi": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 3.1,
+        "professorID": 1383097
+    },
+    "Stephanie Smith": {
+        "avgRating": 2.9000000000000004,
+        "avgDifficulty": 3.2,
+        "professorID": 452993
+    },
+    "Siyao Xu": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 3098574
+    },
+    "James Hobert": {
+        "avgRating": 4,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 1779521
+    },
+    "John Schueller": {
+        "avgRating": 3.2,
+        "avgDifficulty": 3,
+        "professorID": 262463
+    },
+    "Nicole Dorey": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 1089773
+    },
+    "Kelly Martin": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 3135836
+    },
+    "Andrea Villa": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.2,
+        "professorID": 1683328
+    },
+    "Abigail Held": {
+        "avgRating": 3,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2744391
+    },
+    "Donal Bissainte": {
+        "avgRating": 5,
+        "avgDifficulty": 1.3,
+        "professorID": 2974817
+    },
+    "Stephanie Denardo": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 3127607
+    },
+    "Flounder Lee": {
+        "avgRating": 3.6,
+        "avgDifficulty": 1.6,
+        "professorID": 2974519
+    },
+    "Lauren Hodges": {
+        "avgRating": 4,
+        "avgDifficulty": 1.8,
+        "professorID": 2214211
+    },
+    "Cynthia Barnett": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2,
+        "professorID": 2146247
+    },
+    "Ryan Houim": {
+        "avgRating": 2.5,
+        "avgDifficulty": 4.4,
+        "professorID": 2574380
+    },
+    "Caroline Huguenin": {
+        "avgRating": 4.7,
+        "avgDifficulty": 1.9000000000000001,
+        "professorID": 2466033
+    },
+    "Patricia Kio": {
+        "avgRating": 1,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 3054872
+    },
+    "Gail Fanucci": {
+        "avgRating": 3.9000000000000004,
+        "avgDifficulty": 2.6,
+        "professorID": 584841
+    },
+    "James Hamlin": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 2112405
+    },
+    "Emrah Sahin": {
+        "avgRating": 4.9,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 1772477
+    },
+    "Matt Knudsen": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 2795039
+    },
+    "Nick Keiser": {
+        "avgRating": 5,
+        "avgDifficulty": 1.7000000000000002,
+        "professorID": 2899631
+    },
+    "Katherine Grillo": {
+        "avgRating": 4.3,
+        "avgDifficulty": 2.1,
+        "professorID": 2508762
+    },
+    "Lori Warren": {
+        "avgRating": 4.9,
+        "avgDifficulty": 3.2,
+        "professorID": 825556
+    },
+    "Elinore Fresh": {
+        "avgRating": 4.4,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 442256
+    },
+    "Katie Kozlowski": {
+        "avgRating": 5,
+        "avgDifficulty": 1.3,
+        "professorID": 2855926
+    },
+    "Lisa Taylor": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 1.8,
+        "professorID": 2355847
+    },
+    "Jesse Kisembe": {
+        "avgRating": 5,
+        "avgDifficulty": 1.3,
+        "professorID": 2917192
+    },
+    "Conner Mullally": {
+        "avgRating": 4.3,
+        "avgDifficulty": 1.9000000000000001,
+        "professorID": 2658163
+    },
+    "Puminan Punthasee": {
+        "avgRating": 3.6,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 2960451
+    },
+    "Hui Zou": {
+        "avgRating": 2.6,
+        "avgDifficulty": 2.6,
+        "professorID": 469081
+    },
+    "Edward Minchin": {
+        "avgRating": 1.9000000000000001,
+        "avgDifficulty": 3.6,
+        "professorID": 2944318
+    },
+    "Jason Meneely": {
+        "avgRating": 4.5,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 1630462
+    },
+    "Michael Capece": {
+        "avgRating": 3.2,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2152143
+    },
+    "Taryrn Brown": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 2511463
+    },
+    "Darby Walters": {
+        "avgRating": 4.7,
+        "avgDifficulty": 3,
+        "professorID": 2924324
+    },
+    "James Cain": {
+        "avgRating": 4.4,
+        "avgDifficulty": 1.3,
+        "professorID": 2963677
+    },
+    "Shuo Wang": {
+        "avgRating": 2.5,
+        "avgDifficulty": 3.5,
+        "professorID": 2374131
+    },
+    "Ivana Frisa": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.1,
+        "professorID": 2740785
+    },
+    "Andrew Rinzler": {
+        "avgRating": 2.3000000000000003,
+        "avgDifficulty": 3,
+        "professorID": 161308
+    },
+    "James Goodwin": {
+        "avgRating": 5,
+        "avgDifficulty": 2.7,
+        "professorID": 579077
+    },
+    "John Sansalone": {
+        "avgRating": 1.8,
+        "avgDifficulty": 3.7,
+        "professorID": 1134713
+    },
+    "Ali Shafiee": {
+        "avgRating": 4,
+        "avgDifficulty": 3.1,
+        "professorID": 3156669
+    },
+    "Alice Klima": {
+        "avgRating": 3,
+        "avgDifficulty": 3,
+        "professorID": 5054148
+    },
+    "Jesse Render": {
+        "avgRating": 5,
+        "avgDifficulty": 2.7,
+        "professorID": 3157272
+    },
+    "Robert Engle": {
+        "avgRating": 3.7,
+        "avgDifficulty": 2,
+        "professorID": 2298599
+    },
+    "Brandon Meyer": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2806182
+    },
+    "Nicole Kinbarovsky": {
+        "avgRating": 3.7,
+        "avgDifficulty": 1,
+        "professorID": 2900688
+    },
+    "Nicholas Coles": {
+        "avgRating": 5,
+        "avgDifficulty": 1.9000000000000001,
+        "professorID": 3072848
+    },
+    "SHARON PLOTKIN": {
+        "avgRating": 3,
+        "avgDifficulty": 5,
+        "professorID": 2671508
+    },
+    "Seema Bandyopadhyay": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 3.5,
+        "professorID": 913468
+    },
+    "John Cooper": {
+        "avgRating": 2,
+        "avgDifficulty": 3,
+        "professorID": 2583832
+    },
+    "Emily Miller-Cushon": {
+        "avgRating": 4.4,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 2481700
+    },
+    "Suman Chowdhury": {
+        "avgRating": 5,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 3061708
+    },
+    "Craig Smith": {
+        "avgRating": 2.9000000000000004,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 1527971
+    },
+    "Philip Wang": {
+        "avgRating": 2.8000000000000003,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 2460777
+    },
+    "Myoseon Jang": {
+        "avgRating": 1.8,
+        "avgDifficulty": 4.2,
+        "professorID": 1395080
+    },
+    "Joel Houston": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 959108
+    },
+    "Michael Harmon": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 1.8,
+        "professorID": 2873476
+    },
+    "David Ling": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 4,
+        "professorID": 1164988
+    },
+    "Iser Deleon": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 2059820
+    },
+    "Natalia Aleksiun": {
+        "avgRating": 4.3,
+        "avgDifficulty": 2.7,
+        "professorID": 2946275
+    },
+    "Azadeh Jalali": {
+        "avgRating": 4,
+        "avgDifficulty": 1.5,
+        "professorID": 3060590
+    },
+    "Galina Rylkova": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 2.1,
+        "professorID": 579078
+    },
+    "Sean Adams": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 710120
+    },
+    "Jennifer Rea": {
+        "avgRating": 4.7,
+        "avgDifficulty": 1.7000000000000002,
+        "professorID": 3046986
+    },
+    "Soohyoun Ahn": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 1.9000000000000001,
+        "professorID": 2579947
+    },
+    "Marcus Chatfield": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 1,
+        "professorID": 3091205
+    },
+    "Christine Calvert": {
+        "avgRating": 1.3,
+        "avgDifficulty": 4.800000000000001,
+        "professorID": 2977018
+    },
+    "Feng Yue": {
+        "avgRating": 4.9,
+        "avgDifficulty": 2.6,
+        "professorID": 2889191
+    },
+    "Brady Tripp": {
+        "avgRating": 4.5,
+        "avgDifficulty": 4,
+        "professorID": 1807447
+    },
+    "Timothy Murray": {
+        "avgRating": 2.8000000000000003,
+        "avgDifficulty": 1.6,
+        "professorID": 2747680
+    },
+    "Delores James": {
+        "avgRating": 2.2,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 190807
+    },
+    "Joseph Antonelli": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 4.2,
+        "professorID": 2397229
+    },
+    "Christopher McDevitt": {
+        "avgRating": 4.7,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2761915
+    },
+    "Michael Martinez": {
+        "avgRating": 4,
+        "avgDifficulty": 2.6,
+        "professorID": 133222
+    },
+    "Christopher Dutton": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 3089183
+    },
+    "Alexander Wong": {
+        "avgRating": 4.7,
+        "avgDifficulty": 1.3,
+        "professorID": 3048003
+    },
+    "Jason Blackburn": {
+        "avgRating": 3,
+        "avgDifficulty": 4.5,
+        "professorID": 2234360
+    },
+    "Rachel Carrico": {
+        "avgRating": 4.3,
+        "avgDifficulty": 1.8,
+        "professorID": 2554233
+    },
+    "Ashish Aggarwal": {
+        "avgRating": 4.4,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 2394360
+    },
+    "Akintunde Akinyemi": {
+        "avgRating": 4.4,
+        "avgDifficulty": 1.5,
+        "professorID": 964309
+    },
+    "Salah Algabli": {
+        "avgRating": 4.9,
+        "avgDifficulty": 2.7,
+        "professorID": 2646991
+    },
+    "Xumin Zhang": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.5,
+        "professorID": 3026750
+    },
+    "Robert Holt": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 1205193
+    },
+    "Lacie Davis": {
+        "avgRating": 1,
+        "avgDifficulty": 3,
+        "professorID": 5058167
+    },
+    "Jorge Sefair": {
+        "avgRating": 5,
+        "avgDifficulty": 3.5,
+        "professorID": 3017831
+    },
+    "Giulio Ronzoni": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.2,
+        "professorID": 2840928
+    },
+    "Mark Orazem": {
+        "avgRating": 3.6,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 354217
+    },
+    "Saeed Moghaddam": {
+        "avgRating": 3.9000000000000004,
+        "avgDifficulty": 3.6,
+        "professorID": 1516432
+    },
+    "Laura Greenhaw": {
+        "avgRating": 4.3,
+        "avgDifficulty": 2,
+        "professorID": 2586394
+    },
+    "Ginessa Mahar": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 3.5,
+        "professorID": 2168843
+    },
+    "Dennis McCarty": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.5,
+        "professorID": 3013281
+    },
+    "Michael Moulton": {
+        "avgRating": 4.5,
+        "avgDifficulty": 1.3,
+        "professorID": 2154909
+    },
+    "Andrew Nichols": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2,
+        "professorID": 795519
+    },
+    "Helena Mawdsley": {
+        "avgRating": 3,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 2246184
+    },
+    "Zhiyong Cheng": {
+        "avgRating": 3,
+        "avgDifficulty": 4,
+        "professorID": 2941036
+    },
+    "Lindsey Maeshima": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 2943833
+    },
+    "Gaia Zori": {
+        "avgRating": 4.4,
+        "avgDifficulty": 2.1,
+        "professorID": 2824181
+    },
+    "Michael Carrillo": {
+        "avgRating": 4,
+        "avgDifficulty": 2.5,
+        "professorID": 2765380
+    },
+    "Richard Wang": {
+        "avgRating": 3.5,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 545819
+    },
+    "Jeremy Waisome": {
+        "avgRating": 5,
+        "avgDifficulty": 1.6,
+        "professorID": 2705625
+    },
+    "Jill Goslinga": {
+        "avgRating": 3,
+        "avgDifficulty": 4.1000000000000005,
+        "professorID": 1363607
+    },
+    "Nancy Ruzycki": {
+        "avgRating": 4,
+        "avgDifficulty": 2.1,
+        "professorID": 1832133
+    },
+    "Ingrid Kleespies": {
+        "avgRating": 5,
+        "avgDifficulty": 2.1,
+        "professorID": 692403
+    },
+    "Lori Gibbons": {
+        "avgRating": 4,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 2908617
+    },
+    "Max Deardorff": {
+        "avgRating": 3.4000000000000004,
+        "avgDifficulty": 3.5,
+        "professorID": 2416550
+    },
+    "Juan Andrade": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2647976
+    },
+    "Annemarie Furlong": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2529961
+    },
+    "Catia Silva": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 4.1000000000000005,
+        "professorID": 2565118
+    },
+    "Hunter Tierman": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 5080342
+    },
+    "Lyndal Grant": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 2.1,
+        "professorID": 2747505
+    },
+    "Grace John": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 3.7,
+        "professorID": 2518442
+    },
+    "Keith Rambo": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 1916960
+    },
+    "Ana Mohseni": {
+        "avgRating": 4.2,
+        "avgDifficulty": 3.2,
+        "professorID": 2247469
+    },
+    "Madeleine Armstrong": {
+        "avgRating": 5,
+        "avgDifficulty": 1.8,
+        "professorID": 3135981
+    },
+    "Lauren Grant": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 3.5,
+        "professorID": 3163720
+    },
+    "Linda Nguyen": {
+        "avgRating": 3.4000000000000004,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 2294033
+    },
+    "Marina Klimenko": {
+        "avgRating": 2.7,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 1840320
+    },
+    "Hamadi McIntosh": {
+        "avgRating": 1,
+        "avgDifficulty": 5,
+        "professorID": 3153404
+    },
+    "Jonathan Kavalan": {
+        "avgRating": 2.5,
+        "avgDifficulty": 1.8,
+        "professorID": 2334425
+    },
+    "Odile Guinot": {
+        "avgRating": 3.1,
+        "avgDifficulty": 3.5,
+        "professorID": 2839932
+    },
+    "James Gerien-Chen": {
+        "avgRating": 3.5,
+        "avgDifficulty": 4,
+        "professorID": 3127155
+    },
+    "David Prevatt": {
+        "avgRating": 1.5,
+        "avgDifficulty": 3.7,
+        "professorID": 1132536
+    },
+    "Elif Akcali": {
+        "avgRating": 4.5,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 781997
+    },
+    "Antonio Faciola": {
+        "avgRating": 3.9000000000000004,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 2368430
+    },
+    "Alice Emery": {
+        "avgRating": 4.7,
+        "avgDifficulty": 1.3,
+        "professorID": 2580176
+    },
+    "Stephen DeLeonardis": {
+        "avgRating": 1,
+        "avgDifficulty": 4,
+        "professorID": 2770185
+    },
+    "Idris Jeelani": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 2.6,
+        "professorID": 2577425
+    },
+    "Melanie Correll": {
+        "avgRating": 3.1,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 1263265
+    },
+    "Andrew Macintosh": {
+        "avgRating": 5,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2789551
+    },
+    "Satarupa Bhattacharjee": {
+        "avgRating": 2.6,
+        "avgDifficulty": 4.2,
+        "professorID": 3040432
+    },
+    "Olivier Walther": {
+        "avgRating": 3.9000000000000004,
+        "avgDifficulty": 2.7,
+        "professorID": 2640877
+    },
+    "Zhiyuan Wang": {
+        "avgRating": 4.2,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 2509833
+    },
+    "James Cauraugh": {
+        "avgRating": 3.4000000000000004,
+        "avgDifficulty": 3.1,
+        "professorID": 129811
+    },
+    "Kim Bastable": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 2847777
+    },
+    "Yewande Addie": {
+        "avgRating": 3.7,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2469340
+    },
+    "Umesh Persad": {
+        "avgRating": 3,
+        "avgDifficulty": 2,
+        "professorID": 2902336
+    },
+    "Kyle Selley": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 3148312
+    },
+    "Parisa Azizi": {
+        "avgRating": 1,
+        "avgDifficulty": 2,
+        "professorID": 3069443
+    },
+    "Joseph Panzarella": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 3,
+        "professorID": 2477340
+    },
+    "Evan Lauteria": {
+        "avgRating": 4.9,
+        "avgDifficulty": 1.7000000000000002,
+        "professorID": 3052153
+    },
+    "Tiffany Lu": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 3037613
+    },
+    "Jing Zhao": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 3019389
+    },
+    "Carla Tierney": {
+        "avgRating": 5,
+        "avgDifficulty": 1.8,
+        "professorID": 3000594
+    },
+    "Brian Avery": {
+        "avgRating": 4.9,
+        "avgDifficulty": 1.5,
+        "professorID": 2487760
+    },
+    "Debbie Mason": {
+        "avgRating": 1,
+        "avgDifficulty": 2,
+        "professorID": 3063379
+    },
+    "Patrick Grigsby": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 1829633
+    },
+    "Regan Garner": {
+        "avgRating": 4.7,
+        "avgDifficulty": 1.5,
+        "professorID": 965267
+    },
+    "Dale Pracht": {
+        "avgRating": 4.3,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 1125907
+    },
+    "Dinis Trindade": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 3127532
+    },
+    "Alison Reynolds": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.7,
+        "professorID": 1268167
     },
     "Brent Sumerlin": {
         "avgRating": 4.5,
-        "avgDifficulty": 3.7,
+        "avgDifficulty": 3.6,
         "professorID": 1971580
+    },
+    "James Bonczek": {
+        "avgRating": 4.5,
+        "avgDifficulty": 1.8,
+        "professorID": 1022716
+    },
+    "Dustin Hall": {
+        "avgRating": 4,
+        "avgDifficulty": 3.1,
+        "professorID": 2650445
+    },
+    "Bron Taylor": {
+        "avgRating": 1.9000000000000001,
+        "avgDifficulty": 4.5,
+        "professorID": 986640
+    },
+    "BingKan Xue": {
+        "avgRating": 3.4000000000000004,
+        "avgDifficulty": 4,
+        "professorID": 2809643
+    },
+    "Caronne Rush": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 3048865
+    },
+    "Liesel Hamilton": {
+        "avgRating": 3.2,
+        "avgDifficulty": 3.6,
+        "professorID": 3061812
+    },
+    "Leslie Thiele": {
+        "avgRating": 2.2,
+        "avgDifficulty": 3.7,
+        "professorID": 223806
+    },
+    "Audrey Smith": {
+        "avgRating": 3.9000000000000004,
+        "avgDifficulty": 1.6,
+        "professorID": 2604016
+    },
+    "Sonia Singh": {
+        "avgRating": 3.1,
+        "avgDifficulty": 4.5,
+        "professorID": 1687622
+    },
+    "JAMIE LOIZZO": {
+        "avgRating": 3.7,
+        "avgDifficulty": 2,
+        "professorID": 2586208
+    },
+    "Victor Jordan": {
+        "avgRating": 4.7,
+        "avgDifficulty": 2.7,
+        "professorID": 770300
+    },
+    "David Therriault": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 617150
+    },
+    "Daphne Schmid": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 3074952
+    },
+    "Lawrence Clark": {
+        "avgRating": 3.2,
+        "avgDifficulty": 2.6,
+        "professorID": 2808395
+    },
+    "Douglas Gabriel": {
+        "avgRating": 5,
+        "avgDifficulty": 1.4000000000000001,
+        "professorID": 3052132
+    },
+    "Jessica-Jean Stonecipher": {
+        "avgRating": 4.7,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 2533333
+    },
+    "Jusuk Song": {
+        "avgRating": 5,
+        "avgDifficulty": 1.3,
+        "professorID": 2867595
+    },
+    "Olivia Barnard": {
+        "avgRating": 4,
+        "avgDifficulty": 3,
+        "professorID": 3132802
+    },
+    "Hyunjung Kim": {
+        "avgRating": 4.7,
+        "avgDifficulty": 1.3,
+        "professorID": 3047999
+    },
+    "Tianxin Zou": {
+        "avgRating": 3,
+        "avgDifficulty": 3,
+        "professorID": 2717378
+    },
+    "William Littlejohn-Oram": {
+        "avgRating": 5,
+        "avgDifficulty": 1.8,
+        "professorID": 3046939
+    },
+    "Timothy Halloran": {
+        "avgRating": 3.6,
+        "avgDifficulty": 3.7,
+        "professorID": 2709642
+    },
+    "Brian Ray": {
+        "avgRating": 4,
+        "avgDifficulty": 2.5,
+        "professorID": 241571
+    },
+    "Siva Srinivasan": {
+        "avgRating": 5,
+        "avgDifficulty": 4,
+        "professorID": 1449008
+    },
+    "Desika Narayanan": {
+        "avgRating": 4.9,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 2724478
+    },
+    "Jessica Francis": {
+        "avgRating": 5,
+        "avgDifficulty": 1.5,
+        "professorID": 2956600
+    },
+    "Prajakatta Mulay": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 3113085
+    },
+    "Madison Roberts": {
+        "avgRating": 3,
+        "avgDifficulty": 2,
+        "professorID": 3151470
+    },
+    "Bradford Daigneault": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 2746390
+    },
+    "Conrad Cheung": {
+        "avgRating": 5,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 3127423
+    },
+    "Jad Atweh": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 3130348
+    },
+    "Stephanie Bohlman": {
+        "avgRating": 4,
+        "avgDifficulty": 3,
+        "professorID": 2783728
+    },
+    "Robert Wagman": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 2,
+        "professorID": 171174
+    },
+    "DOUGLAS TURNER": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 2763962
+    },
+    "Seun Ajoseh": {
+        "avgRating": 3.7,
+        "avgDifficulty": 1.7000000000000002,
+        "professorID": 3145240
+    },
+    "David Macdonald": {
+        "avgRating": 4.3,
+        "avgDifficulty": 2.7,
+        "professorID": 2960891
+    },
+    "Roy Holler": {
+        "avgRating": 3.7,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2788964
+    },
+    "Carolyn Kelley": {
+        "avgRating": 4.9,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 1241103
+    },
+    "Shenhao Wang": {
+        "avgRating": 5,
+        "avgDifficulty": 2.5,
+        "professorID": 2932516
+    },
+    "Melissa Munson": {
+        "avgRating": 3.5,
+        "avgDifficulty": 2.5,
+        "professorID": 2291367
+    },
+    "Thomas Dolce": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2265200
+    },
+    "Patrick Carmichael": {
+        "avgRating": 3.7,
+        "avgDifficulty": 3.6,
+        "professorID": 2525231
+    },
+    "Sasha Matar": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 1.6,
+        "professorID": 2892690
+    },
+    "Kevin Keating": {
+        "avgRating": 3.5,
+        "avgDifficulty": 3.7,
+        "professorID": 421057
+    },
+    "George Christou": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 168051
+    },
+    "Ryan Wilhelmi": {
+        "avgRating": 3,
+        "avgDifficulty": 2.9000000000000004,
+        "professorID": 2386368
+    },
+    "Patrick Inglett": {
+        "avgRating": 1.7000000000000002,
+        "avgDifficulty": 4.3,
+        "professorID": 1136969
+    },
+    "Albert Ritzhaupt": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2.5,
+        "professorID": 1626289
+    },
+    "Aqsa Bashir": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 3.2,
+        "professorID": 2655029
+    },
+    "Orlando Laitano": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 3087538
+    },
+    "Louise Villanueva": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 3136859
+    },
+    "William Kenney": {
+        "avgRating": 5,
+        "avgDifficulty": 1.4000000000000001,
+        "professorID": 2288782
+    },
+    "Stephen Mulkey": {
+        "avgRating": 3.7,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 257574
+    },
+    "Charles Parks": {
+        "avgRating": 4.2,
+        "avgDifficulty": 3.1,
+        "professorID": 811133
+    },
+    "Paul Madsen": {
+        "avgRating": 4.4,
+        "avgDifficulty": 3.7,
+        "professorID": 1930863
+    },
+    "David Holmes": {
+        "avgRating": 5,
+        "avgDifficulty": 2.5,
+        "professorID": 2789540
+    },
+    "Renwei Mei": {
+        "avgRating": 1.8,
+        "avgDifficulty": 4.2,
+        "professorID": 582767
+    },
+    "Mario Poceski": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 3.5,
+        "professorID": 656150
+    },
+    "Welson Tremura": {
+        "avgRating": 3.9000000000000004,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 322062
+    },
+    "Nicole Stedman": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 2.2,
+        "professorID": 1116484
+    },
+    "Christina Boucher": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 2297813
+    },
+    "Taryn Buckley": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 1.2000000000000002,
+        "professorID": 1310323
+    },
+    "Juliette Hawkins": {
+        "avgRating": 3,
+        "avgDifficulty": 4,
+        "professorID": 3163530
+    },
+    "Robert Stone": {
+        "avgRating": 3.6,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 3093213
+    },
+    "Corene Matyas": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 3,
+        "professorID": 748244
+    },
+    "Joan Frosch": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 1.3,
+        "professorID": 915781
+    },
+    "Anil Rao": {
+        "avgRating": 4,
+        "avgDifficulty": 4.1000000000000005,
+        "professorID": 929071
+    },
+    "Megan Mocko": {
+        "avgRating": 3.4000000000000004,
+        "avgDifficulty": 2.9000000000000004,
+        "professorID": 2677017
+    },
+    "Ghatu Subhash": {
+        "avgRating": 4.3,
+        "avgDifficulty": 3.2,
+        "professorID": 1127463
+    },
+    "Elliot Douglas": {
+        "avgRating": 3.6,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 185040
+    },
+    "Brenda Chalfin": {
+        "avgRating": 2.7,
+        "avgDifficulty": 3.2,
+        "professorID": 264441
+    },
+    "Marcus Davis": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2814443
+    },
+    "Max Skjonsberg": {
+        "avgRating": 5,
+        "avgDifficulty": 1.9000000000000001,
+        "professorID": 3005528
+    },
+    "Nawari Nawari": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 1.6,
+        "professorID": 2635760
+    },
+    "Arnaud Marsiglietti": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 2689064
+    },
+    "Shanting Chen": {
+        "avgRating": 4.7,
+        "avgDifficulty": 1.8,
+        "professorID": 2954622
+    },
+    "Eric Kligerman": {
+        "avgRating": 4.7,
+        "avgDifficulty": 2.7,
+        "professorID": 546819
+    },
+    "Andrew Selepak": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 1266255
+    },
+    "Geraldine Klarenberg": {
+        "avgRating": 4.3,
+        "avgDifficulty": 2,
+        "professorID": 2754633
+    },
+    "Marit Ostebo": {
+        "avgRating": 4.4,
+        "avgDifficulty": 2.1,
+        "professorID": 2134473
+    },
+    "Jesse Dallery": {
+        "avgRating": 4.7,
+        "avgDifficulty": 2.6,
+        "professorID": 108751
+    },
+    "Jennifer Braddock": {
+        "avgRating": 4.4,
+        "avgDifficulty": 3.2,
+        "professorID": 1526743
+    },
+    "Liandra Larsen": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 1.1,
+        "professorID": 2546787
+    },
+    "Sergio Vega": {
+        "avgRating": 3.6,
+        "avgDifficulty": 2.1,
+        "professorID": 808094
+    },
+    "Antonette Bennett": {
+        "avgRating": 4.3,
+        "avgDifficulty": 3,
+        "professorID": 5067511
+    },
+    "Sarah Moeller": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 3.1,
+        "professorID": 2764964
+    },
+    "Anne Mathews": {
+        "avgRating": 3.5,
+        "avgDifficulty": 3,
+        "professorID": 2507417
+    },
+    "Frederick Kates": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 3.1,
+        "professorID": 2394039
+    },
+    "Arunava Banerjee": {
+        "avgRating": 4.4,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 443201
+    },
+    "Mariano German-Coley": {
+        "avgRating": 5,
+        "avgDifficulty": 2.7,
+        "professorID": 2651785
+    },
+    "Andrew Wehle": {
+        "avgRating": 3.1,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 2360004
+    },
+    "Bryon Moraski": {
+        "avgRating": 3.6,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 108713
+    },
+    "Myunghee You": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 3.1,
+        "professorID": 3057636
+    },
+    "Derek Hunt": {
+        "avgRating": 5,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 2596978
+    },
+    "Mickey Nall": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 3.1,
+        "professorID": 2204488
+    },
+    "Mary Hart": {
+        "avgRating": 1.7000000000000002,
+        "avgDifficulty": 4.1000000000000005,
+        "professorID": 2571264
+    },
+    "Todd Adams": {
+        "avgRating": 1,
+        "avgDifficulty": 3,
+        "professorID": 2928769
+    },
+    "Annesha Palit": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 3162772
+    },
+    "Yuan Sun": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 1.4000000000000001,
+        "professorID": 2987985
+    },
+    "Kyle Mendes": {
+        "avgRating": 4.9,
+        "avgDifficulty": 1.3,
+        "professorID": 2784351
+    },
+    "Sherrie Nunn": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2848822
+    },
+    "Matthew Sowcik": {
+        "avgRating": 4.4,
+        "avgDifficulty": 1.4000000000000001,
+        "professorID": 2187871
+    },
+    "Cheng Yu": {
+        "avgRating": 2.9000000000000004,
+        "avgDifficulty": 2.5,
+        "professorID": 2404833
+    },
+    "Robert Judin": {
+        "avgRating": 5,
+        "avgDifficulty": 1.6,
+        "professorID": 2813612
+    },
+    "Jason Weaver": {
+        "avgRating": 4,
+        "avgDifficulty": 3.7,
+        "professorID": 819402
+    },
+    "Danielle Jake-Schoffman": {
+        "avgRating": 2.3000000000000003,
+        "avgDifficulty": 4.3,
+        "professorID": 2654311
+    },
+    "Rodrigo Borges": {
+        "avgRating": 3.6,
+        "avgDifficulty": 2.6,
+        "professorID": 2499533
+    },
+    "Kevin Winstead": {
+        "avgRating": 5,
+        "avgDifficulty": 1.5,
+        "professorID": 2969531
+    },
+    "Masoud Gheisari": {
+        "avgRating": 3.7,
+        "avgDifficulty": 3,
+        "professorID": 2404382
+    },
+    "Paul Lim": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 3134187
+    },
+    "Xiaoguang Zhang": {
+        "avgRating": 2.6,
+        "avgDifficulty": 3.7,
+        "professorID": 2864952
+    },
+    "Karen Hegland": {
+        "avgRating": 4,
+        "avgDifficulty": 4,
+        "professorID": 2690206
+    },
+    "Nathan Rothschild": {
+        "avgRating": 3.5,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 2091095
+    },
+    "Colleen Beucher": {
+        "avgRating": 4.7,
+        "avgDifficulty": 1.4000000000000001,
+        "professorID": 3029671
+    },
+    "Alyssa Zucker": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2316730
+    },
+    "Saga Shermis": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 3110192
+    },
+    "Robert Ocampo": {
+        "avgRating": 5,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 3112641
+    },
+    "Ragnhildur Bjarnadottir": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2332521
+    },
+    "Eamon O'Connor": {
+        "avgRating": 4.5,
+        "avgDifficulty": 1.6,
+        "professorID": 2721473
+    },
+    "Danling Fu": {
+        "avgRating": 2.6,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 993741
+    },
+    "Ryan Good": {
+        "avgRating": 3.5,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 1538749
+    },
+    "Hwayoung Cho": {
+        "avgRating": 1,
+        "avgDifficulty": 5,
+        "professorID": 2641763
+    },
+    "Amal Narayanan": {
+        "avgRating": 4.4,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 5065936
+    },
+    "Sergei Shabanov": {
+        "avgRating": 4.5,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 398144
+    },
+    "Zea Miller": {
+        "avgRating": 5,
+        "avgDifficulty": 1.3,
+        "professorID": 2731959
+    },
+    "Fatemeh Tavassoli": {
+        "avgRating": 3.5,
+        "avgDifficulty": 3.2,
+        "professorID": 2990070
+    },
+    "John Laibson": {
+        "avgRating": 4.5,
+        "avgDifficulty": 1,
+        "professorID": 1914219
+    },
+    "David Foster": {
+        "avgRating": 3.7,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 761808
+    },
+    "Ira Harkness": {
+        "avgRating": 5,
+        "avgDifficulty": 1.9000000000000001,
+        "professorID": 2919707
+    },
+    "Jing Guo": {
+        "avgRating": 3.7,
+        "avgDifficulty": 3.7,
+        "professorID": 2658051
+    },
+    "Abdoulaye Kane": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 2.2,
+        "professorID": 620153
     },
     "Michael Harris": {
         "avgRating": 4.800000000000001,
         "avgDifficulty": 4,
         "professorID": 2297172
     },
-    "Pasha Agoes": {
-        "avgRating": 4.1000000000000005,
-        "avgDifficulty": 2,
-        "professorID": 2862677
+    "Henry Adams": {
+        "avgRating": 5,
+        "avgDifficulty": 2.5,
+        "professorID": 2946049
     },
-    "Pavlo Antonenko": {
+    "Candice Adams-Mitchell": {
+        "avgRating": 4,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 2725848
+    },
+    "Arch Mainous": {
+        "avgRating": 3.5,
+        "avgDifficulty": 2.5,
+        "professorID": 2523558
+    },
+    "Brenda Such": {
+        "avgRating": 4.5,
+        "avgDifficulty": 1.5,
+        "professorID": 3118337
+    },
+    "Aroba Saleem": {
+        "avgRating": 3.6,
+        "avgDifficulty": 3,
+        "professorID": 2529928
+    },
+    "Robyn Goodman": {
+        "avgRating": 4,
+        "avgDifficulty": 3.5,
+        "professorID": 2203418
+    },
+    "Chris Janiszewski": {
+        "avgRating": 1,
+        "avgDifficulty": 4,
+        "professorID": 1074520
+    },
+    "Daniel O'Neill": {
+        "avgRating": 4.5,
+        "avgDifficulty": 3.1,
+        "professorID": 378999
+    },
+    "Maddy Coy": {
+        "avgRating": 4.7,
+        "avgDifficulty": 1.8,
+        "professorID": 2411813
+    },
+    "Naibi Marinas": {
+        "avgRating": 2.8000000000000003,
+        "avgDifficulty": 3.5,
+        "professorID": 1021346
+    },
+    "Robert Hatfield": {
+        "avgRating": 1,
+        "avgDifficulty": 5,
+        "professorID": 2781355
+    },
+    "JEONGMIN HAM": {
+        "avgRating": 4.2,
+        "avgDifficulty": 1.4000000000000001,
+        "professorID": 3052599
+    },
+    "Peter Sin": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 3.1,
+        "professorID": 379052
+    },
+    "Agata Kowalewska": {
+        "avgRating": 3.2,
+        "avgDifficulty": 3.2,
+        "professorID": 1952593
+    },
+    "Carolyn Hanson": {
+        "avgRating": 3,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 2473682
+    },
+    "Victor Harris": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 2,
+        "professorID": 1644547
+    },
+    "Elizabeth Calienes": {
+        "avgRating": 5,
+        "avgDifficulty": 2.5,
+        "professorID": 2656073
+    },
+    "Tobias Lodemann": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 3077484
+    },
+    "John Krigbaum": {
+        "avgRating": 3.7,
+        "avgDifficulty": 3.5,
+        "professorID": 126107
+    },
+    "Kevin Folta": {
+        "avgRating": 4.7,
+        "avgDifficulty": 2.2,
+        "professorID": 512605
+    },
+    "Amanda Subalusky": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 3091999
+    },
+    "Seth Bernstein": {
+        "avgRating": 3.7,
+        "avgDifficulty": 3.1,
+        "professorID": 2590711
+    },
+    "Pablo Lamino": {
+        "avgRating": 4.5,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2949447
+    },
+    "Yasumasa Takano": {
+        "avgRating": 2.2,
+        "avgDifficulty": 4.2,
+        "professorID": 1437799
+    },
+    "David Diehl": {
+        "avgRating": 3.6,
+        "avgDifficulty": 4,
+        "professorID": 1564038
+    },
+    "Ethan White": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 2435755
+    },
+    "Suzanne Chapman": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2287157
+    },
+    "Yu Yang": {
+        "avgRating": 2.3000000000000003,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 2690667
+    },
+    "Luiz Passalacqua": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2,
+        "professorID": 3113540
+    },
+    "Mark Power Smith": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 3149417
+    },
+    "Norman Fitz-Coy": {
+        "avgRating": 2.7,
+        "avgDifficulty": 4.6000000000000005,
+        "professorID": 352847
+    },
+    "Alireza Entezari": {
+        "avgRating": 3,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 1669386
+    },
+    "Jamie Garner": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 2.9000000000000004,
+        "professorID": 2469970
+    },
+    "Silvio Dos Santos": {
+        "avgRating": 2.7,
+        "avgDifficulty": 4.3,
+        "professorID": 1092019
+    },
+    "Elizabeth Washington": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 1729760
+    },
+    "Cheng Zhang": {
+        "avgRating": 5,
+        "avgDifficulty": 3,
+        "professorID": 3024406
+    },
+    "Christine Overdevest": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2617608
+    },
+    "Anton Matytsin": {
+        "avgRating": 3.6,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 2587459
+    },
+    "Paul Richards": {
+        "avgRating": 4.4,
+        "avgDifficulty": 1.7000000000000002,
+        "professorID": 1767480
+    },
+    "Brian Gendreau": {
+        "avgRating": 4.7,
+        "avgDifficulty": 3.7,
+        "professorID": 1642114
+    },
+    "Eric Evert": {
+        "avgRating": 5,
+        "avgDifficulty": 3.5,
+        "professorID": 3126485
+    },
+    "Fatma Gunay": {
+        "avgRating": 4,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2489477
+    },
+    "Derek Burdette": {
+        "avgRating": 4.4,
+        "avgDifficulty": 1.6,
+        "professorID": 2648796
+    },
+    "Hitomi Greenslet": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.6,
+        "professorID": 1833652
+    },
+    "Maggie Clifford": {
+        "avgRating": 4,
+        "avgDifficulty": 1.7000000000000002,
+        "professorID": 3027655
+    },
+    "Eric Potsdam": {
+        "avgRating": 4,
+        "avgDifficulty": 3.6,
+        "professorID": 378365
+    },
+    "Jeffrey Harrison": {
+        "avgRating": 4.2,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 623990
+    },
+    "Michael O'Malley": {
+        "avgRating": 4,
+        "avgDifficulty": 2,
+        "professorID": 3063798
+    },
+    "Tuba Yavuz": {
+        "avgRating": 3.1,
+        "avgDifficulty": 3.2,
+        "professorID": 596886
+    },
+    "Cynthia Simmons": {
+        "avgRating": 3,
+        "avgDifficulty": 3.1,
+        "professorID": 2206010
+    },
+    "James Ji": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 3073091
+    },
+    "Yukai Chen": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2.7,
+        "professorID": 3002963
+    },
+    "Brigitte Weltman-Aron": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 897552
+    },
+    "Anthony Smith": {
+        "avgRating": 4.2,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 2595939
+    },
+    "Selman Hershfield": {
+        "avgRating": 4.5,
+        "avgDifficulty": 3,
+        "professorID": 343755
+    },
+    "Jill Ingram": {
+        "avgRating": 4.3,
+        "avgDifficulty": 2,
+        "professorID": 3061863
+    },
+    "Steven Thomas": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 1.5,
+        "professorID": 1477354
+    },
+    "Cayley Robinson": {
+        "avgRating": 5,
+        "avgDifficulty": 1.4000000000000001,
+        "professorID": 2977551
+    },
+    "Scott Rane": {
+        "avgRating": 5,
+        "avgDifficulty": 2.5,
+        "professorID": 3033851
+    },
+    "Aritram Dhar": {
+        "avgRating": 5,
+        "avgDifficulty": 1.3,
+        "professorID": 2991587
+    },
+    "Jeyoul Choi": {
+        "avgRating": 4.5,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2663528
+    },
+    "Peter Kima": {
+        "avgRating": 3.5,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 903093
+    },
+    "Christine Bucan": {
+        "avgRating": 4.7,
+        "avgDifficulty": 2,
+        "professorID": 2896986
+    },
+    "MEGAN MCVAY": {
+        "avgRating": 3,
+        "avgDifficulty": 3.5,
+        "professorID": 2448495
+    },
+    "Deepak Haarith": {
+        "avgRating": 3.5,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 3160604
+    },
+    "Tre Easterly": {
+        "avgRating": 4,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 1299415
+    },
+    "Matias Shedden": {
+        "avgRating": 4.3,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 2928218
+    },
+    "Xin Tang": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2682083
+    },
+    "Stephen Coombes": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.7,
+        "professorID": 2350086
+    },
+    "Robert Parker": {
+        "avgRating": 2.6,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 1914202
+    },
+    "Richard Woodard": {
+        "avgRating": 3.5,
+        "avgDifficulty": 3.5,
+        "professorID": 485523
+    },
+    "Jack Kugelmass": {
+        "avgRating": 4.9,
+        "avgDifficulty": 1,
+        "professorID": 1074860
+    },
+    "Eleanor Laughlin": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 2.7,
+        "professorID": 2221287
+    },
+    "Jaeyun Moon": {
+        "avgRating": 1,
+        "avgDifficulty": 4,
+        "professorID": 3133484
+    },
+    "Nicole Gravina": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.7,
+        "professorID": 2578953
+    },
+    "Laura Cruz Castro": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 2.9000000000000004,
+        "professorID": 2840256
+    },
+    "Peter Sprowls": {
+        "avgRating": 5,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 2397823
+    },
+    "Leslie Murray": {
+        "avgRating": 2.2,
+        "avgDifficulty": 4.7,
+        "professorID": 1944299
+    },
+    "Richard Crew": {
+        "avgRating": 3,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 248592
+    },
+    "Scott Cinel": {
+        "avgRating": 4,
+        "avgDifficulty": 3,
+        "professorID": 2765123
+    },
+    "Ye Xia": {
+        "avgRating": 1.9000000000000001,
+        "avgDifficulty": 4.2,
+        "professorID": 2669496
+    },
+    "Aaron King": {
+        "avgRating": 1.4000000000000001,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 3006830
+    },
+    "George Adams": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 2.6,
+        "professorID": 2934910
+    },
+    "Jonathan Scheffe": {
+        "avgRating": 4.3,
+        "avgDifficulty": 3.1,
+        "professorID": 2128315
+    },
+    "David Waybright": {
+        "avgRating": 3.4000000000000004,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 173721
+    },
+    "Su Ar Lee": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 1.9000000000000001,
+        "professorID": 1030957
+    },
+    "Frank Garvan": {
+        "avgRating": 4.1000000000000005,
+        "avgDifficulty": 3,
+        "professorID": 59335
+    },
+    "Konstantinos Kapparis": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 1.8,
+        "professorID": 2388965
+    },
+    "Ana Porras": {
+        "avgRating": 5,
+        "avgDifficulty": 1.7000000000000002,
+        "professorID": 2759509
+    },
+    "Daliso Leslie": {
+        "avgRating": 2.8000000000000003,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 2874489
+    },
+    "Mark Pacheco": {
+        "avgRating": 5,
+        "avgDifficulty": 1.5,
+        "professorID": 2513990
+    },
+    "Eric Vallee": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.6,
+        "professorID": 2659766
+    },
+    "Cameron Buckner": {
+        "avgRating": 5,
+        "avgDifficulty": 1.5,
+        "professorID": 3088315
+    },
+    "Linda Stevenson": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2768998
+    },
+    "Eleni Papadopoulou": {
+        "avgRating": 5,
+        "avgDifficulty": 2.2,
+        "professorID": 3062379
+    },
+    "Christopher Silver": {
+        "avgRating": 3,
+        "avgDifficulty": 3,
+        "professorID": 2659299
+    },
+    "Neha Rani": {
+        "avgRating": 2.2,
+        "avgDifficulty": 1.8,
+        "professorID": 2982983
+    },
+    "Benjamin Baiser": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2098640
+    },
+    "Mckenzie Landrum": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 2707533
+    },
+    "Kyla Mcmullen": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 3.6,
+        "professorID": 2035683
+    },
+    "Nathalie Ciesco": {
+        "avgRating": 3.5,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 468782
+    },
+    "Ryan Anderson": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 3156720
+    },
+    "Serdar Kirli": {
+        "avgRating": 3.9000000000000004,
+        "avgDifficulty": 4,
+        "professorID": 690647
+    },
+    "Chad Carr": {
+        "avgRating": 3.3000000000000003,
+        "avgDifficulty": 3.2,
+        "professorID": 1210723
+    },
+    "Walter Murfee": {
+        "avgRating": 4,
+        "avgDifficulty": 3,
+        "professorID": 2564173
+    },
+    "Jaime Ruiz": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 3.5,
+        "professorID": 2241067
+    },
+    "SADIE HUNDEMER": {
+        "avgRating": 4.7,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 2978013
+    },
+    "Maria Ripol": {
+        "avgRating": 3.6,
+        "avgDifficulty": 3,
+        "professorID": 154463
+    },
+    "Douglas Spearot": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 3.7,
+        "professorID": 2232885
+    },
+    "Evan Grillon": {
+        "avgRating": 3.5,
+        "avgDifficulty": 1.5,
+        "professorID": 3011632
+    },
+    "Victoria Miller": {
+        "avgRating": 3,
+        "avgDifficulty": 2.5,
+        "professorID": 2692848
+    },
+    "Steven Laux": {
+        "avgRating": 4.2,
+        "avgDifficulty": 2.2,
+        "professorID": 2343161
+    },
+    "Kevin Jones": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2.7,
+        "professorID": 2187882
+    },
+    "Jennifer Coenen": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 472368
+    },
+    "Michael von Fricken": {
         "avgRating": 4.800000000000001,
         "avgDifficulty": 2.2,
-        "professorID": 1825785
+        "professorID": 1808627
     },
-    "Ben Smith": {
+    "Vladimir Rakov": {
+        "avgRating": 2.7,
+        "avgDifficulty": 3.5,
+        "professorID": 391727
+    },
+    "Gustavo Cortes": {
+        "avgRating": 3.7,
+        "avgDifficulty": 3.9000000000000004,
+        "professorID": 2586126
+    },
+    "Sarra Tlili": {
+        "avgRating": 2,
+        "avgDifficulty": 4.3,
+        "professorID": 1383984
+    },
+    "Aitong Li": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 3123167
+    },
+    "Ana Longo": {
+        "avgRating": 2.1,
+        "avgDifficulty": 3.7,
+        "professorID": 2588317
+    },
+    "Demetra Christou": {
+        "avgRating": 4.9,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 1742226
+    },
+    "Marianne Vernetson": {
+        "avgRating": 5,
+        "avgDifficulty": 1.8,
+        "professorID": 2895141
+    },
+    "William Mobley": {
+        "avgRating": 2.8000000000000003,
+        "avgDifficulty": 4.5,
+        "professorID": 2047454
+    },
+    "Andrew Wolpert": {
+        "avgRating": 4.3,
+        "avgDifficulty": 3.2,
+        "professorID": 980897
+    },
+    "Melissa Mellon": {
+        "avgRating": 4,
+        "avgDifficulty": 2.6,
+        "professorID": 665303
+    },
+    "Sergei Pilyugin": {
+        "avgRating": 4,
+        "avgDifficulty": 3.5,
+        "professorID": 120658
+    },
+    "Sara Rampazzi": {
+        "avgRating": 2.1,
+        "avgDifficulty": 3.6,
+        "professorID": 2781186
+    },
+    "Tim Altmeyer": {
+        "avgRating": 3,
+        "avgDifficulty": 3,
+        "professorID": 1427403
+    },
+    "Gregory Davis": {
+        "avgRating": 5,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 2944092
+    },
+    "Oliver Grundmann": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 1827919
+    },
+    "Dylan Tagrin": {
+        "avgRating": 3.6,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 3113090
+    },
+    "Jacob Regier": {
         "avgRating": 4.1000000000000005,
         "avgDifficulty": 2.9000000000000004,
-        "professorID": 926703
+        "professorID": 2655579
     },
-    "Heather Vrana": {
+    "Glen Billesbach": {
+        "avgRating": 4.5,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 2790049
+    },
+    "Bryan Franz": {
+        "avgRating": 2,
+        "avgDifficulty": 4,
+        "professorID": 3124641
+    },
+    "Matt Friedl": {
+        "avgRating": 3.4000000000000004,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 2942518
+    },
+    "Colleen Rua": {
         "avgRating": 5,
+        "avgDifficulty": 2.6,
+        "professorID": 2546709
+    },
+    "Nikolay Bliznyuk": {
+        "avgRating": 3.8000000000000003,
+        "avgDifficulty": 3.8000000000000003,
+        "professorID": 1628484
+    },
+    "Derek Mann": {
+        "avgRating": 4,
         "avgDifficulty": 3.3000000000000003,
-        "professorID": 2448851
+        "professorID": 3040803
+    },
+    "Selwyn Piramuthu": {
+        "avgRating": 4.3,
+        "avgDifficulty": 1.8,
+        "professorID": 131641
+    },
+    "Ted Spiker": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 3046049
+    },
+    "Kerry Costello": {
+        "avgRating": 5,
+        "avgDifficulty": 2.7,
+        "professorID": 2872671
+    },
+    "Charlie Mitchell": {
+        "avgRating": 3.9000000000000004,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 2644882
+    },
+    "Nathan Stelari": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2783789
+    },
+    "Kimberly Stubbs": {
+        "avgRating": 3.5,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 2995869
+    },
+    "Chase Hartquist": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 3127982
+    },
+    "Hiromi Kaneda": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 3140809
+    },
+    "Lindsey Thomas": {
+        "avgRating": 5,
+        "avgDifficulty": 1.3,
+        "professorID": 2483349
+    },
+    "Meixia Zhao": {
+        "avgRating": 5,
+        "avgDifficulty": 4,
+        "professorID": 3032567
+    },
+    "Michael Tegeder": {
+        "avgRating": 4.3,
+        "avgDifficulty": 2.7,
+        "professorID": 1304285
+    },
+    "Daniel Yesenosky": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2977275
+    },
+    "Bala Rathinasabapathi": {
+        "avgRating": 4.5,
+        "avgDifficulty": 1.4000000000000001,
+        "professorID": 564192
     },
     "Alix Rexford": {
         "avgRating": 4.3,
         "avgDifficulty": 3.4000000000000004,
         "professorID": 2697226
+    },
+    "Maria Esterline": {
+        "avgRating": 4.9,
+        "avgDifficulty": 2,
+        "professorID": 2688014
+    },
+    "Ricarda Foxx": {
+        "avgRating": 4.5,
+        "avgDifficulty": 1.3,
+        "professorID": 2995610
+    },
+    "Bin Liu": {
+        "avgRating": 5,
+        "avgDifficulty": 5,
+        "professorID": 3149235
+    },
+    "Sylvie Blum": {
+        "avgRating": 4.6000000000000005,
+        "avgDifficulty": 2.6,
+        "professorID": 549098
+    },
+    "Risa Wada": {
+        "avgRating": 4.9,
+        "avgDifficulty": 3,
+        "professorID": 2296807
+    },
+    "Mark Sheplak": {
+        "avgRating": 3.1,
+        "avgDifficulty": 4.7,
+        "professorID": 851998
+    },
+    "Heather Gibson": {
+        "avgRating": 4.4,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 484589
+    },
+    "Heidi Lannon": {
+        "avgRating": 3.7,
+        "avgDifficulty": 2.9000000000000004,
+        "professorID": 160404
+    },
+    "John Kraft": {
+        "avgRating": 1.5,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 2069690
+    },
+    "Ross Ptacek": {
+        "avgRating": 2.9000000000000004,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 2107003
+    },
+    "Keri Johnson": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 1956413
+    },
+    "David Herman": {
+        "avgRating": 3,
+        "avgDifficulty": 2,
+        "professorID": 3088623
+    },
+    "Jodi Schorb": {
+        "avgRating": 4,
+        "avgDifficulty": 3.2,
+        "professorID": 931068
+    },
+    "Edo Navot": {
+        "avgRating": 3.7,
+        "avgDifficulty": 2.7,
+        "professorID": 2814775
+    },
+    "Johanna Engstrom": {
+        "avgRating": 4.9,
+        "avgDifficulty": 1.7000000000000002,
+        "professorID": 2854120
+    },
+    "Jie Xu": {
+        "avgRating": 2.8000000000000003,
+        "avgDifficulty": 2.8000000000000003,
+        "professorID": 3058415
+    },
+    "Ivan Ruchkin": {
+        "avgRating": 4,
+        "avgDifficulty": 3.7,
+        "professorID": 3057377
+    },
+    "Daniel Seidel": {
+        "avgRating": 3.2,
+        "avgDifficulty": 4.3,
+        "professorID": 2442994
+    },
+    "David Lucier": {
+        "avgRating": 5,
+        "avgDifficulty": 1.8,
+        "professorID": 2722480
+    },
+    "Joanna Hernandez": {
+        "avgRating": 4.5,
+        "avgDifficulty": 3,
+        "professorID": 2480503
+    },
+    "Gabriele Suboch": {
+        "avgRating": 1,
+        "avgDifficulty": 4.5,
+        "professorID": 2701404
+    },
+    "Jessica Sheffield": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 3,
+        "professorID": 3010553
+    },
+    "Cindy Naranjo": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2429535
+    },
+    "Debra Barry": {
+        "avgRating": 4,
+        "avgDifficulty": 3.3000000000000003,
+        "professorID": 2554537
+    },
+    "Edwin Marte": {
+        "avgRating": 3.5,
+        "avgDifficulty": 2,
+        "professorID": 2740590
+    },
+    "Vincent Bindschaedler": {
+        "avgRating": 4.2,
+        "avgDifficulty": 3.6,
+        "professorID": 2680322
+    },
+    "Tarek Saab": {
+        "avgRating": 3.2,
+        "avgDifficulty": 4.2,
+        "professorID": 1254666
+    },
+    "Seung Hyuk Jang": {
+        "avgRating": 4.800000000000001,
+        "avgDifficulty": 2,
+        "professorID": 2919447
+    },
+    "Yao-Chin Wang": {
+        "avgRating": 4,
+        "avgDifficulty": 2.3000000000000003,
+        "professorID": 2812545
+    },
+    "Kelsey Garrison": {
+        "avgRating": 5,
+        "avgDifficulty": 1.5,
+        "professorID": 3033077
+    },
+    "Gary Consolazio": {
+        "avgRating": 4.4,
+        "avgDifficulty": 3.6,
+        "professorID": 831241
+    },
+    "Hengxuan Chi": {
+        "avgRating": 5,
+        "avgDifficulty": 2,
+        "professorID": 2812544
+    },
+    "Manuel Simons": {
+        "avgRating": 4,
+        "avgDifficulty": 2.4000000000000004,
+        "professorID": 2906223
+    },
+    "Bojan Lazarevic": {
+        "avgRating": 4.9,
+        "avgDifficulty": 2.1,
+        "professorID": 2527052
+    },
+    "Robert Winsler": {
+        "avgRating": 5,
+        "avgDifficulty": 1,
+        "professorID": 3163154
+    },
+    "Amie Baisley": {
+        "avgRating": 2.4000000000000004,
+        "avgDifficulty": 3.4000000000000004,
+        "professorID": 2584667
+    },
+    "Michael Griffis": {
+        "avgRating": 3.7,
+        "avgDifficulty": 2.6,
+        "professorID": 1680882
     }
 }
